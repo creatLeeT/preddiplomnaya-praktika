@@ -1,0 +1,124 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+  <Catalog uuid="c6b04833-c4bb-5f06-9a62-4f930c3fbca1">
+    <InternalInfo>
+      <xr:GeneratedType name="CatalogObject.Сотрудники" category="Object">
+        <xr:TypeId>0d8b8258-cc15-5e70-9805-0f12c25d077f</xr:TypeId>
+        <xr:ValueId>fe71042b-e040-517a-bc9e-8458725c1cb0</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="CatalogRef.Сотрудники" category="Ref">
+        <xr:TypeId>796a60d4-74f9-5948-a437-d2d02d4c4ad3</xr:TypeId>
+        <xr:ValueId>57ab6cd2-8e95-56e2-8e6d-2900cca87fa1</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="CatalogSelection.Сотрудники" category="Selection">
+        <xr:TypeId>6a0b51ab-e218-53f7-8d3d-1ffe1570be62</xr:TypeId>
+        <xr:ValueId>0b7ce11c-0b85-5b0d-9401-b9836a609d81</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="CatalogList.Сотрудники" category="List">
+        <xr:TypeId>cb08f3b8-92eb-5d47-96af-70ecd6cf1fa2</xr:TypeId>
+        <xr:ValueId>808af911-9520-51d5-b110-f46223e782c1</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="CatalogManager.Сотрудники" category="Manager">
+        <xr:TypeId>edd98dab-0ccd-52ab-9877-26c93fa20d64</xr:TypeId>
+        <xr:ValueId>332ec849-358c-5590-aa25-e12668b12d4a</xr:ValueId>
+      </xr:GeneratedType>
+    </InternalInfo>
+    <Properties>
+      <Name>Сотрудники</Name>
+      <Synonym>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Сотрудники</v8:content>
+        </v8:item>
+      </Synonym>
+      <Comment></Comment>
+      <Hierarchical>false</Hierarchical>
+      <CodeLength>9</CodeLength>
+      <DescriptionLength>100</DescriptionLength>
+      <CodeType>String</CodeType>
+      <CodeAllowedLength>Variable</CodeAllowedLength>
+      <CheckUnique>true</CheckUnique>
+      <Autonumbering>true</Autonumbering>
+      <DefaultPresentation>AsDescription</DefaultPresentation>
+      <EditType>InDialog</EditType>
+      <UseStandardCommands>true</UseStandardCommands>
+      <DataLockControlMode>Managed</DataLockControlMode>
+      <FullTextSearch>DontUse</FullTextSearch>
+    </Properties>
+    <ChildObjects>
+      <Attribute uuid="b81b5246-3a6e-569a-af5f-fa2f72c40188">
+        <Properties>
+          <Name>Подразделение</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Подразделение</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+          <Type>
+            <v8:Type>cfg:CatalogRef.Подразделения</v8:Type>
+          </Type>
+          <FillChecking>DontCheck</FillChecking>
+        </Properties>
+      </Attribute>
+      <Attribute uuid="a00e045c-de80-5857-9149-91b1dd267fa7">
+        <Properties>
+          <Name>Должность</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Должность</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+          <Type>
+            <v8:Type>xs:string</v8:Type>
+            <v8:StringQualifiers>
+              <v8:Length>160</v8:Length>
+              <v8:AllowedLength>Variable</v8:AllowedLength>
+            </v8:StringQualifiers>
+          </Type>
+          <FillChecking>DontCheck</FillChecking>
+        </Properties>
+      </Attribute>
+      <Attribute uuid="91b7de1c-1bca-541d-ae90-9764b26b7465">
+        <Properties>
+          <Name>ДневнаяНорма</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Дневная норма, ч</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+          <Type>
+            <v8:Type>xs:decimal</v8:Type>
+            <v8:NumberQualifiers>
+              <v8:Digits>10</v8:Digits>
+              <v8:FractionDigits>2</v8:FractionDigits>
+              <v8:AllowedSign>Any</v8:AllowedSign>
+            </v8:NumberQualifiers>
+          </Type>
+          <FillChecking>DontCheck</FillChecking>
+        </Properties>
+      </Attribute>
+      <Attribute uuid="ffa853c2-10b1-53c8-87d7-bb9e0670974a">
+        <Properties>
+          <Name>Активен</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Активен</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+          <Type>
+            <v8:Type>xs:boolean</v8:Type>
+          </Type>
+          <FillChecking>DontCheck</FillChecking>
+        </Properties>
+      </Attribute>
+    </ChildObjects>
+  </Catalog>
+</MetaDataObject>

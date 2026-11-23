@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+  <AccumulationRegister uuid="1f4c9a53-069b-5885-88a3-e16c4084de76">
+    <InternalInfo>
+      <xr:GeneratedType name="AccumulationRegisterRecord.ПлановаяЗагрузка" category="Record">
+        <xr:TypeId>752d085b-41b4-5021-bab8-f102499d60e7</xr:TypeId>
+        <xr:ValueId>07bc2688-8fff-5ca1-bbb3-b8329da10ad1</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="AccumulationRegisterManager.ПлановаяЗагрузка" category="Manager">
+        <xr:TypeId>f68f0f71-d511-580a-8b2b-05cfe5664c40</xr:TypeId>
+        <xr:ValueId>f52004c3-f984-5bcd-881f-3e9def0ae0f2</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="AccumulationRegisterSelection.ПлановаяЗагрузка" category="Selection">
+        <xr:TypeId>4ce0e120-74d6-550b-b9d1-4c4476333c62</xr:TypeId>
+        <xr:ValueId>f3410559-e055-5fbe-96fc-cf610896c0ee</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="AccumulationRegisterList.ПлановаяЗагрузка" category="List">
+        <xr:TypeId>afa34fa2-e901-51f6-8fb6-9f23415d220e</xr:TypeId>
+        <xr:ValueId>7a51c087-18d3-51b1-ac18-505dea8e531b</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="AccumulationRegisterRecordSet.ПлановаяЗагрузка" category="RecordSet">
+        <xr:TypeId>f0a087d1-2723-58e9-a1b9-dfcd22976529</xr:TypeId>
+        <xr:ValueId>884958d9-77ff-5fd8-93ea-c0114d5684c2</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="AccumulationRegisterRecordKey.ПлановаяЗагрузка" category="RecordKey">
+        <xr:TypeId>8b68fbb7-c4b6-5d10-9ef6-2a86f92ac6c5</xr:TypeId>
+        <xr:ValueId>337280b2-f525-5284-aeeb-1bbcb49a20aa</xr:ValueId>
+      </xr:GeneratedType>
+    </InternalInfo>
+    <Properties>
+      <Name>ПлановаяЗагрузка</Name>
+      <Synonym>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Плановая загрузка</v8:content>
+        </v8:item>
+      </Synonym>
+      <Comment></Comment>
+      <RegisterType>Turnovers</RegisterType>
+      <UseStandardCommands>true</UseStandardCommands>
+      <DataLockControlMode>Managed</DataLockControlMode>
+      <EnableTotalsSplitting>false</EnableTotalsSplitting>
+    </Properties>
+    <ChildObjects>
+      <Dimension uuid="e158955e-797c-54a3-ac5c-8b2afbb8bb47">
+        <Properties>
+          <Name>Сотрудник</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Сотрудник</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+          <Type>
+            <v8:Type>cfg:CatalogRef.Сотрудники</v8:Type>
+          </Type>
+          <FillChecking>DontCheck</FillChecking>
+        </Properties>
+      </Dimension>
+      <Dimension uuid="cd86f34f-2dca-5db7-af58-2495d67d950d">
+        <Properties>
+          <Name>Подразделение</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Подразделение</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+          <Type>
+            <v8:Type>cfg:CatalogRef.Подразделения</v8:Type>
+          </Type>
+          <FillChecking>DontCheck</FillChecking>
+        </Properties>
+      </Dimension>
+      <Dimension uuid="5b9082c7-af1f-50a8-b23e-cb4fedb9281e">
+        <Properties>
+          <Name>ВидРаботы</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>ВидРаботы</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+          <Type>
+            <v8:Type>cfg:CatalogRef.ВидыРабот</v8:Type>
+          </Type>
+          <FillChecking>DontCheck</FillChecking>
+        </Properties>
+      </Dimension>
+      <Resource uuid="fba60098-b1f4-50ef-826b-e8275b478dad">
+        <Properties>
+          <Name>Часы</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Часы</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+          <Type>
+            <v8:Type>xs:decimal</v8:Type>
+            <v8:NumberQualifiers>
+              <v8:Digits>10</v8:Digits>
+              <v8:FractionDigits>2</v8:FractionDigits>
+              <v8:AllowedSign>Any</v8:AllowedSign>
+            </v8:NumberQualifiers>
+          </Type>
+          <FillChecking>DontCheck</FillChecking>
+        </Properties>
+      </Resource>
+    </ChildObjects>
+  </AccumulationRegister>
+</MetaDataObject>

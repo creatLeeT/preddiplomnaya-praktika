@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+  <Report uuid="13dd76e1-ae1f-55e1-84af-f025b1033e47">
+    <InternalInfo>
+      <xr:GeneratedType name="ReportObject.ЗагрузкаСотрудников" category="Object">
+        <xr:TypeId>15455809-b9d9-50f1-a92d-f97597af7148</xr:TypeId>
+        <xr:ValueId>4bd3329d-e3a0-5819-8964-5707657c53e6</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="ReportManager.ЗагрузкаСотрудников" category="Manager">
+        <xr:TypeId>bbb66b04-30cb-5246-9b83-54ba7f4e31c6</xr:TypeId>
+        <xr:ValueId>afbbd41e-47e9-5afc-ae27-2655d5836a5b</xr:ValueId>
+      </xr:GeneratedType>
+    </InternalInfo>
+    <Properties>
+      <Name>ЗагрузкаСотрудников</Name>
+      <Synonym>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Загрузка сотрудников</v8:content>
+        </v8:item>
+      </Synonym>
+      <Comment></Comment>
+      <UseStandardCommands>true</UseStandardCommands>
+      <DefaultForm>Report.ЗагрузкаСотрудников.Form.ФормаОтчета</DefaultForm>
+    </Properties>
+    <ChildObjects>
+      <Form>ФормаОтчета</Form>
+    </ChildObjects>
+  </Report>
+</MetaDataObject>
