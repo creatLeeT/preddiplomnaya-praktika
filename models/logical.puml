@@ -1,0 +1,107 @@
+@startuml
+!pragma layout smetana
+skinparam dpi 180
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 15
+skinparam classFontSize 16
+skinparam classAttributeFontSize 14
+skinparam shadowing false
+skinparam backgroundColor white
+skinparam monochrome true
+skinparam linetype polyline
+skinparam nodesep 26
+skinparam ranksep 45
+hide circle
+
+entity "Подразделение" as dep {
+  {field} Ссылка [PK]
+  {field} Код
+  {field} Наименование
+  {field} Описание
+  {field} Руководитель [проект]
+  {field} Телефон [проект]
+  {field} Почта [проект]
+  {field} Активно [проект]
+}
+entity "Сотрудник" as emp {
+  {field} Ссылка [PK]
+  {field} Код
+  {field} Наименование
+  {field} Подразделение [FK]
+  {field} Должность
+  {field} ДневнаяНорма, ч
+  {field} Активен
+  {field} ПометкаУдаления
+}
+entity "Вид работы" as type {
+  {field} Ссылка [PK]
+  {field} Код
+  {field} Наименование
+  {field} Описание
+  {field} НормаЧасов [проект]
+  {field} Квалификация [проект]
+  {field} Активен [проект]
+  {field} ЕдиницаУчета [проект]
+}
+entity "План работ" as plan {
+  {field} Ссылка [PK]
+  {field} Номер
+  {field} Дата
+  {field} Подразделение [FK]
+  {field} НачалоПериода
+  {field} КонецПериода
+  {field} Ответственный [FK]
+  {field} Проведен
+}
+entity "Назначение" as rows {
+  {field} План [PK, FK]
+  {field} НомерСтроки [PK]
+  {field} Сотрудник [FK]
+  {field} ВидРаботы [FK]
+  {field} ДатаРаботы
+  {field} Часы
+  {field} Описание
+  {field} Приоритет [проект]
+}
+entity "Плановая загрузка" as reg {
+  {field} Регистратор [PK, FK]
+  {field} НомерСтроки [PK]
+  {field} Период
+  {field} Активность
+  {field} Сотрудник [FK]
+  {field} Подразделение [FK]
+  {field} ВидРаботы [FK]
+  {field} Часы
+}
+entity "Пользователь ИБ" as usr {
+  {field} УникальныйИдентификатор [PK]
+  {field} Имя
+  {field} ПолноеИмя
+  {field} АутентификацияСтандартная
+  {field} Роли (набор)
+}
+entity "Роль" as role {
+  {field} UUID [PK]
+  {field} Имя
+  {field} Синоним
+  {field} Комментарий
+  {field} Права (набор)
+}
+dep "1" -right- "N" emp : состоит
+dep "1" -down- "N" plan : планирует
+plan "1" -right- "N" rows : содержит
+emp "1" -down- "N" rows : исполняет
+type "1" -down- "N" rows : определяет
+usr "M" -right- "N" role : имеет права
+rows .right.> reg : формирует
+emp -[hidden]right- type
+type -[hidden]down- reg
+plan -[hidden]down- usr
+rows -[hidden]down- role
+legend bottom
+PK — идентификатор; FK — ссылка. 1, M, N — кратности у концов линий.
+Регистратор ссылается на план работ; дополнительные связи регистра указаны в его полях.
+Пунктир — создание записи из назначения. Пользователь и роль — объекты платформы.
+[проект] — реквизит для развития; в выгрузке прототипа отсутствует.
+endlegend
+@enduml

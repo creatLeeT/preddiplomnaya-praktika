@@ -1,0 +1,133 @@
+{
+  "dep": {
+    "source": "Catalogs/Подразделения.xml",
+    "part": "",
+    "fields": [
+      {
+        "name": "Описание",
+        "type": "Строка(160)",
+        "kind": "Attribute"
+      }
+    ]
+  },
+  "emp": {
+    "source": "Catalogs/Сотрудники.xml",
+    "part": "",
+    "fields": [
+      {
+        "name": "Подразделение",
+        "type": "Ссылка Подразделения",
+        "kind": "Attribute"
+      },
+      {
+        "name": "Должность",
+        "type": "Строка(160)",
+        "kind": "Attribute"
+      },
+      {
+        "name": "ДневнаяНорма",
+        "type": "Число(10,2)",
+        "kind": "Attribute"
+      },
+      {
+        "name": "Активен",
+        "type": "Булево",
+        "kind": "Attribute"
+      }
+    ]
+  },
+  "type": {
+    "source": "Catalogs/ВидыРабот.xml",
+    "part": "",
+    "fields": [
+      {
+        "name": "Описание",
+        "type": "Строка(160)",
+        "kind": "Attribute"
+      }
+    ]
+  },
+  "plan": {
+    "source": "Documents/ПланРабот.xml",
+    "part": "",
+    "fields": [
+      {
+        "name": "Подразделение",
+        "type": "Ссылка Подразделения",
+        "kind": "Attribute"
+      },
+      {
+        "name": "НачалоПериода",
+        "type": "Дата",
+        "kind": "Attribute"
+      },
+      {
+        "name": "КонецПериода",
+        "type": "Дата",
+        "kind": "Attribute"
+      },
+      {
+        "name": "Ответственный",
+        "type": "Ссылка Сотрудники",
+        "kind": "Attribute"
+      }
+    ]
+  },
+  "rows": {
+    "source": "Documents/ПланРабот.xml",
+    "part": "Работы",
+    "fields": [
+      {
+        "name": "Сотрудник",
+        "type": "Ссылка Сотрудники",
+        "kind": "Attribute"
+      },
+      {
+        "name": "ВидРаботы",
+        "type": "Ссылка ВидыРабот",
+        "kind": "Attribute"
+      },
+      {
+        "name": "ДатаРаботы",
+        "type": "Дата",
+        "kind": "Attribute"
+      },
+      {
+        "name": "Часы",
+        "type": "Число(10,2)",
+        "kind": "Attribute"
+      },
+      {
+        "name": "Описание",
+        "type": "Строка(160)",
+        "kind": "Attribute"
+      }
+    ]
+  },
+  "reg": {
+    "source": "AccumulationRegisters/ПлановаяЗагрузка.xml",
+    "part": "",
+    "fields": [
+      {
+        "name": "Сотрудник",
+        "type": "Ссылка Сотрудники",
+        "kind": "Dimension"
+      },
+      {
+        "name": "Подразделение",
+        "type": "Ссылка Подразделения",
+        "kind": "Dimension"
+      },
+      {
+        "name": "ВидРаботы",
+        "type": "Ссылка ВидыРабот",
+        "kind": "Dimension"
+      },
+      {
+        "name": "Часы",
+        "type": "Число(10,2)",
+        "kind": "Resource"
+      }
+    ]
+  }
+}

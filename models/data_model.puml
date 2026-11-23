@@ -1,0 +1,97 @@
+@startuml
+!pragma layout smetana
+skinparam dpi 180
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 15
+skinparam classFontSize 16
+skinparam classAttributeFontSize 14
+skinparam shadowing false
+skinparam backgroundColor white
+skinparam monochrome true
+skinparam linetype polyline
+skinparam nodesep 26
+skinparam ranksep 45
+hide circle
+
+entity "Подразделение" as dep {
+  {field} Ссылка [PK]
+  {field} Код: Строка(9)
+  {field} Наименование: Строка(100)
+  {field} Описание: Строка(160)
+}
+entity "Сотрудник" as emp {
+  {field} Ссылка [PK]
+  {field} Код: Строка(9)
+  {field} Наименование: Строка(100)
+  {field} Подразделение: Ссылка [FK]
+  {field} Должность: Строка(160)
+  {field} ДневнаяНорма: Число(10,2)
+  {field} Активен: Булево
+}
+entity "Вид работы" as type {
+  {field} Ссылка [PK]
+  {field} Код: Строка(9)
+  {field} Наименование: Строка(100)
+  {field} Описание: Строка(160)
+}
+entity "План работ" as plan {
+  {field} Ссылка [PK]
+  {field} Номер: Строка(9)
+  {field} Дата: Дата
+  {field} Проведен: Булево
+  {field} Подразделение: Ссылка [FK]
+  {field} НачалоПериода: Дата
+  {field} КонецПериода: Дата
+  {field} Ответственный: Ссылка [FK]
+}
+entity "Назначение" as rows {
+  {field} Ссылка + НомерСтроки [PK]
+  {field} Сотрудник: Ссылка [FK]
+  {field} ВидРаботы: Ссылка [FK]
+  {field} ДатаРаботы: Дата
+  {field} Часы: Число(10,2)
+  {field} Описание: Строка(160)
+}
+entity "Плановая загрузка" as reg {
+  {field} Регистратор + НомерСтроки [PK]
+  {field} Период: Дата
+  {field} Активность: Булево
+  {field} Сотрудник: Ссылка [FK]
+  {field} Подразделение: Ссылка [FK]
+  {field} ВидРаботы: Ссылка [FK]
+  {field} Часы: Число(10,2)
+}
+entity "Пользователь ИБ" as usr {
+  {field} Системный объект 1С
+  {field} УникальныйИдентификатор [PK]
+  {field} Имя
+  {field} ПолноеИмя
+  {field} АутентификацияСтандартная
+  {field} Роли (набор)
+}
+entity "Роль" as role {
+  {field} Системный объект 1С
+  {field} UUID [PK]
+  {field} Имя
+  {field} Синоним
+  {field} Комментарий
+  {field} Права (набор)
+}
+dep "1" -right- "N" emp : состоит
+dep "1" -down- "N" plan : планирует
+plan "1" -right- "N" rows : содержит
+emp "1" -down- "N" rows : исполняет
+type "1" -down- "N" rows : определяет
+usr "M" -right- "N" role : имеет права
+rows .right.> reg : формирует
+emp -[hidden]right- type
+type -[hidden]down- reg
+plan -[hidden]down- usr
+rows -[hidden]down- role
+legend bottom
+PK — идентификатор; FK — ссылка. 1, M, N — кратности у концов линий.
+Регистратор ссылается на план работ; дополнительные связи регистра указаны в его полях.
+Пунктир — создание записи из назначения. Пользователь и роль — объекты платформы.
+Физическое хранилище формирует платформа; имена SQL-таблиц не назначаются вручную.
+endlegend
+@enduml

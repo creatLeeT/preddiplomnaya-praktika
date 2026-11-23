@@ -1,0 +1,48 @@
+@startuml
+!pragma layout smetana
+skinparam dpi 180
+skinparam defaultFontName "Times New Roman"
+skinparam defaultFontSize 15
+skinparam classFontSize 16
+skinparam classAttributeFontSize 14
+skinparam shadowing false
+skinparam backgroundColor white
+skinparam monochrome true
+skinparam linetype polyline
+skinparam nodesep 26
+skinparam ranksep 45
+hide circle
+
+entity "Подразделение" as dep {
+}
+entity "Сотрудник" as emp {
+}
+entity "Вид работы" as type {
+}
+entity "План работ" as plan {
+}
+entity "Назначение" as rows {
+}
+entity "Плановая загрузка" as reg {
+}
+entity "Пользователь ИБ" as usr {
+}
+entity "Роль" as role {
+}
+dep "1" -right- "N" emp : состоит
+dep "1" -down- "N" plan : планирует
+plan "1" -right- "N" rows : содержит
+emp "1" -down- "N" rows : исполняет
+type "1" -down- "N" rows : определяет
+usr "M" -right- "N" role : имеет права
+rows .right.> reg : формирует
+emp -[hidden]right- type
+type -[hidden]down- reg
+plan -[hidden]down- usr
+rows -[hidden]down- role
+legend bottom
+PK — идентификатор; FK — ссылка. 1, M, N — кратности у концов линий.
+Регистратор ссылается на план работ; дополнительные связи регистра указаны в его полях.
+Пунктир — создание записи из назначения. Пользователь и роль — объекты платформы.
+endlegend
+@enduml
