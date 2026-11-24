@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+  <Catalog uuid="753496ed-b234-5a72-ab30-59107572ffdb">
+    <InternalInfo>
+      <xr:GeneratedType name="CatalogObject.Оборудование" category="Object">
+        <xr:TypeId>ff65a55c-bf1a-5dd0-8249-6facb49305b8</xr:TypeId>
+        <xr:ValueId>d2b95604-0318-57b2-96b5-deeba0848805</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="CatalogRef.Оборудование" category="Ref">
+        <xr:TypeId>c0707f7a-a410-5954-ae08-eed552edc559</xr:TypeId>
+        <xr:ValueId>4522078b-8cad-509e-ab3f-c1af616b6cec</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="CatalogSelection.Оборудование" category="Selection">
+        <xr:TypeId>45bb29e9-1267-5e17-a96c-dd421ce5451b</xr:TypeId>
+        <xr:ValueId>321ab4a7-f8c0-5b26-876a-1b9f4f667e69</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="CatalogList.Оборудование" category="List">
+        <xr:TypeId>09bbf7a7-55fd-5dd1-9a1f-2ba406aaf272</xr:TypeId>
+        <xr:ValueId>96e23652-2d2b-5187-a824-fc25d8a8b444</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="CatalogManager.Оборудование" category="Manager">
+        <xr:TypeId>c849783b-d5b9-5189-b3a9-48788f02b235</xr:TypeId>
+        <xr:ValueId>23dac028-b4f7-56ab-98fa-08a29a1cf64e</xr:ValueId>
+      </xr:GeneratedType>
+    </InternalInfo>
+    <Properties>
+      <Name>Оборудование</Name>
+      <Synonym>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Оборудование</v8:content>
+        </v8:item>
+      </Synonym>
+      <Comment></Comment>
+      <Hierarchical>false</Hierarchical>
+      <CodeLength>9</CodeLength>
+      <DescriptionLength>100</DescriptionLength>
+      <CodeType>String</CodeType>
+      <CodeAllowedLength>Variable</CodeAllowedLength>
+      <CheckUnique>true</CheckUnique>
+      <Autonumbering>true</Autonumbering>
+      <DefaultPresentation>AsDescription</DefaultPresentation>
+      <EditType>InDialog</EditType>
+      <UseStandardCommands>true</UseStandardCommands>
+      <DataLockControlMode>Managed</DataLockControlMode>
+      <FullTextSearch>DontUse</FullTextSearch>
+    </Properties>
+    <ChildObjects>
+      <Attribute uuid="0af17f3f-5fa4-56d9-8920-605be604a95b">
+        <Properties>
+          <Name>Помещение</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Помещение</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+          <Type>
+            <v8:Type>cfg:CatalogRef.Помещения</v8:Type>
+          </Type>
+          <FillChecking>DontCheck</FillChecking>
+        </Properties>
+      </Attribute>
+      <Attribute uuid="87b0e8d8-7f10-5d3c-b9f8-b8fcaf42ee63">
+        <Properties>
+          <Name>Описание</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Описание</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+          <Type>
+            <v8:Type>xs:string</v8:Type>
+            <v8:StringQualifiers>
+              <v8:Length>160</v8:Length>
+              <v8:AllowedLength>Variable</v8:AllowedLength>
+            </v8:StringQualifiers>
+          </Type>
+          <FillChecking>DontCheck</FillChecking>
+        </Properties>
+      </Attribute>
+    </ChildObjects>
+  </Catalog>
+</MetaDataObject>

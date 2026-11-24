@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+  <Catalog uuid="67162f79-6e14-53fb-ade8-0ccdf2ed68f3">
+    <InternalInfo>
+      <xr:GeneratedType name="CatalogObject.ВидыОтсутствий" category="Object">
+        <xr:TypeId>6ebaa1d1-5302-569a-8f4d-39b0f093e567</xr:TypeId>
+        <xr:ValueId>fb4d2f95-c027-54fa-9c4f-0ea967b6f7d9</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="CatalogRef.ВидыОтсутствий" category="Ref">
+        <xr:TypeId>00dd9f40-4dcc-5e96-8ff5-4d65f964f732</xr:TypeId>
+        <xr:ValueId>cd93c571-2f0f-5f42-8a7b-e823047a4c21</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="CatalogSelection.ВидыОтсутствий" category="Selection">
+        <xr:TypeId>eb738e53-7ff5-5bcf-94d0-4c1b2510b207</xr:TypeId>
+        <xr:ValueId>8a65c3de-df71-5111-a7eb-25c75f473f24</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="CatalogList.ВидыОтсутствий" category="List">
+        <xr:TypeId>907f5e85-6638-5603-a8d5-af7fa7d71c1b</xr:TypeId>
+        <xr:ValueId>8d536043-b383-5e2c-b2a4-91ef7866e845</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="CatalogManager.ВидыОтсутствий" category="Manager">
+        <xr:TypeId>22253efc-a82c-5d17-8771-bc5771a10f62</xr:TypeId>
+        <xr:ValueId>f41b16da-942a-53ed-b246-a63083ab97cc</xr:ValueId>
+      </xr:GeneratedType>
+    </InternalInfo>
+    <Properties>
+      <Name>ВидыОтсутствий</Name>
+      <Synonym>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Виды отсутствий</v8:content>
+        </v8:item>
+      </Synonym>
+      <Comment></Comment>
+      <Hierarchical>false</Hierarchical>
+      <CodeLength>9</CodeLength>
+      <DescriptionLength>100</DescriptionLength>
+      <CodeType>String</CodeType>
+      <CodeAllowedLength>Variable</CodeAllowedLength>
+      <CheckUnique>true</CheckUnique>
+      <Autonumbering>true</Autonumbering>
+      <DefaultPresentation>AsDescription</DefaultPresentation>
+      <EditType>InDialog</EditType>
+      <UseStandardCommands>true</UseStandardCommands>
+      <DataLockControlMode>Managed</DataLockControlMode>
+      <FullTextSearch>DontUse</FullTextSearch>
+    </Properties>
+    <ChildObjects>
+      <Attribute uuid="8803a5d5-d47a-5a20-888c-016ca026e331">
+        <Properties>
+          <Name>Описание</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Описание</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+          <Type>
+            <v8:Type>xs:string</v8:Type>
+            <v8:StringQualifiers>
+              <v8:Length>160</v8:Length>
+              <v8:AllowedLength>Variable</v8:AllowedLength>
+            </v8:StringQualifiers>
+          </Type>
+          <FillChecking>DontCheck</FillChecking>
+        </Properties>
+      </Attribute>
+    </ChildObjects>
+  </Catalog>
+</MetaDataObject>

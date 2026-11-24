@@ -1,0 +1,121 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+  <Document uuid="a3a31e3a-7b85-5cb3-8d17-2543924b421e">
+    <InternalInfo>
+      <xr:GeneratedType name="DocumentObject.СогласованиеЗаявки" category="Object">
+        <xr:TypeId>9b2f2e76-a350-5d7b-ac6c-64756f8eeccd</xr:TypeId>
+        <xr:ValueId>8d8f6a74-067c-54d9-9955-8ac4cc5f735c</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="DocumentRef.СогласованиеЗаявки" category="Ref">
+        <xr:TypeId>eebf2802-ef55-5cce-a972-1fceff025be4</xr:TypeId>
+        <xr:ValueId>79bda700-4b90-5e77-adbe-f6dfae563703</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="DocumentSelection.СогласованиеЗаявки" category="Selection">
+        <xr:TypeId>8c2ac8d5-3113-5e43-b2dd-335c0ed92f35</xr:TypeId>
+        <xr:ValueId>8008d69e-2c9b-5f77-9b6e-eb5312746ab7</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="DocumentList.СогласованиеЗаявки" category="List">
+        <xr:TypeId>ab8eb4d2-fc72-5194-ab95-655cb2d546b1</xr:TypeId>
+        <xr:ValueId>283d204e-cbc3-5766-ac8a-d7ff36684638</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="DocumentManager.СогласованиеЗаявки" category="Manager">
+        <xr:TypeId>1972a28d-9a7e-5122-b735-3cb26ad77d66</xr:TypeId>
+        <xr:ValueId>aecc0bb1-d2f7-5746-8bd4-5d9dd95db167</xr:ValueId>
+      </xr:GeneratedType>
+    </InternalInfo>
+    <Properties>
+      <Name>СогласованиеЗаявки</Name>
+      <Synonym>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Согласование заявки</v8:content>
+        </v8:item>
+      </Synonym>
+      <Comment></Comment>
+      <NumberType>String</NumberType>
+      <NumberLength>9</NumberLength>
+      <NumberAllowedLength>Variable</NumberAllowedLength>
+      <NumberPeriodicity>Year</NumberPeriodicity>
+      <CheckUnique>true</CheckUnique>
+      <Autonumbering>true</Autonumbering>
+      <RealTimePosting>Deny</RealTimePosting>
+      <RegisterRecordsDeletion>AutoDeleteOnUnpost</RegisterRecordsDeletion>
+      <RegisterRecordsWritingOnPost>WriteModified</RegisterRecordsWritingOnPost>
+      <SequenceFilling>AutoFill</SequenceFilling>
+      <UseStandardCommands>true</UseStandardCommands>
+      <DataLockControlMode>Managed</DataLockControlMode>
+      <FullTextSearch>DontUse</FullTextSearch>
+      <Posting>Deny</Posting>
+    </Properties>
+    <ChildObjects>
+      <Attribute uuid="09773c91-74a5-55f3-8130-81effb233124">
+        <Properties>
+          <Name>Подразделение</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Подразделение</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+          <Type>
+            <v8:Type>cfg:CatalogRef.Подразделения</v8:Type>
+          </Type>
+          <FillChecking>DontCheck</FillChecking>
+        </Properties>
+      </Attribute>
+      <Attribute uuid="acd2a264-51e4-5c19-a176-59e760b9859e">
+        <Properties>
+          <Name>Комментарий</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Комментарий</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+          <Type>
+            <v8:Type>xs:string</v8:Type>
+            <v8:StringQualifiers>
+              <v8:Length>160</v8:Length>
+              <v8:AllowedLength>Variable</v8:AllowedLength>
+            </v8:StringQualifiers>
+          </Type>
+          <FillChecking>DontCheck</FillChecking>
+        </Properties>
+      </Attribute>
+      <Attribute uuid="d19cbba1-e7ae-58d0-ba82-31b8902f696c">
+        <Properties>
+          <Name>Заявка</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Заявка</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+          <Type>
+            <v8:Type>cfg:DocumentRef.ЗаявкаНаВыполнениеРабот</v8:Type>
+          </Type>
+          <FillChecking>DontCheck</FillChecking>
+        </Properties>
+      </Attribute>
+      <Attribute uuid="374b7f50-8785-51e1-9e93-68170dd2a2fa">
+        <Properties>
+          <Name>Решение</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Решение</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+          <Type>
+            <v8:Type>cfg:EnumRef.СтатусыЗаявки</v8:Type>
+          </Type>
+          <FillChecking>DontCheck</FillChecking>
+        </Properties>
+      </Attribute>
+    </ChildObjects>
+  </Document>
+</MetaDataObject>

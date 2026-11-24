@@ -42,7 +42,7 @@
 			</UsePurposes>
 			<ScriptVariant>Russian</ScriptVariant>
 			<DefaultRoles/>
-			<Vendor></Vendor>
+			<Vendor/>
 			<Version>1.0.0</Version>
 			<UpdateCatalogAddress/>
 			<IncludeHelpInContents>false</IncludeHelpInContents>
@@ -244,6 +244,6 @@
 		</Properties>
 		<ChildObjects>
 			<Language>Русский</Language>
-		<Catalog>Подразделения</Catalog><Catalog>Сотрудники</Catalog><Catalog>ВидыРабот</Catalog><Document>ПланРабот</Document><AccumulationRegister>ПлановаяЗагрузка</AccumulationRegister><Report>ЗагрузкаСотрудников</Report><CommonModule>ПланированиеСервер</CommonModule><Subsystem>Планирование</Subsystem><Role>Администратор</Role><Role>Руководитель</Role><Role>Сотрудник</Role></ChildObjects>
+		<Subsystem>Планирование</Subsystem><Subsystem>НормативноСправочнаяИнформация</Subsystem><Subsystem>УчетРабочегоВремени</Subsystem><Subsystem>АнализИОтчетность</Subsystem><CommonModule>ПланированиеСервер</CommonModule><Role>Администратор</Role><Role>Руководитель</Role><Role>Сотрудник</Role><Constant>ДневнаяНормаЧасовПоУмолчанию</Constant><Constant>ОсновноеПодразделение</Constant><Catalog>Подразделения</Catalog><Catalog>Сотрудники</Catalog><Catalog>ВидыРабот</Catalog><Catalog>Контрагенты</Catalog><Catalog>Должности</Catalog><Catalog>ГрафикиРаботы</Catalog><Catalog>ПроизводственныеКалендари</Catalog><Catalog>ВидыОтсутствий</Catalog><Catalog>Проекты</Catalog><Catalog>Оборудование</Catalog><Catalog>РабочиеМеста</Catalog><Catalog>КвалификационныеРазряды</Catalog><Catalog>ПричиныИзмененияПлана</Catalog><Catalog>Помещения</Catalog><Catalog>ЭтапыПроектов</Catalog><Document>ПланРабот</Document><Document>ЗаявкаНаВыполнениеРабот</Document><Document>ТабельУчетаРабочегоВремени</Document><Document>РегистрацияОтсутствия</Document><Document>РегистрацияПереработки</Document><Document>АктВыполненныхРабот</Document><Document>НазначениеНаПроект</Document><Document>ИзменениеПланаРабот</Document><Document>ГрафикОтпусков</Document><Document>СогласованиеЗаявки</Document><Enum>СтатусыЗаявки</Enum><Enum>ВидыЗанятости</Enum><Enum>ПриоритетыРабот</Enum><Report>ЗагрузкаСотрудников</Report><Report>ПланФактВыполненияРабот</Report><Report>ЗагрузкаПодразделенийЗаПериод</Report><Report>ОтсутствияСотрудников</Report><Report>ПереработкиЗаПериод</Report><DataProcessor>РабочееМестоРуководителя</DataProcessor><InformationRegister>НормыВремени</InformationRegister><AccumulationRegister>ПлановаяЗагрузка</AccumulationRegister><AccumulationRegister>ФактическоеВремя</AccumulationRegister><AccumulationRegister>Переработки</AccumulationRegister></ChildObjects>
 	</Configuration>
 </MetaDataObject>

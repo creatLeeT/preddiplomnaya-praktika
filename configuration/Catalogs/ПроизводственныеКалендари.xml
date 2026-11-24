@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+  <Catalog uuid="56531831-7b3a-51b9-bece-03911a197996">
+    <InternalInfo>
+      <xr:GeneratedType name="CatalogObject.ПроизводственныеКалендари" category="Object">
+        <xr:TypeId>a757d369-4a88-5e74-b12b-02d4ea283e59</xr:TypeId>
+        <xr:ValueId>9dfe13ff-e95c-5c95-9de8-3c87d80661ba</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="CatalogRef.ПроизводственныеКалендари" category="Ref">
+        <xr:TypeId>d15b837c-3947-5417-93ab-3e625164dce8</xr:TypeId>
+        <xr:ValueId>d9bf0940-f2f2-5dd3-9f3b-9632732899e9</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="CatalogSelection.ПроизводственныеКалендари" category="Selection">
+        <xr:TypeId>2d2405c8-6961-5dbf-a323-d0b31f740704</xr:TypeId>
+        <xr:ValueId>594e4743-7a55-56df-8e32-fc8b15dd366e</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="CatalogList.ПроизводственныеКалендари" category="List">
+        <xr:TypeId>8ca9e56d-c57a-5916-81a1-cb4210b589f2</xr:TypeId>
+        <xr:ValueId>6db043b5-b11e-5805-90d5-5d39fa167b95</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="CatalogManager.ПроизводственныеКалендари" category="Manager">
+        <xr:TypeId>f25bd432-5565-56f5-bcdd-1ca566ece8e9</xr:TypeId>
+        <xr:ValueId>34a0b6da-27e4-5fa7-8287-e775985e2861</xr:ValueId>
+      </xr:GeneratedType>
+    </InternalInfo>
+    <Properties>
+      <Name>ПроизводственныеКалендари</Name>
+      <Synonym>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Производственные календари</v8:content>
+        </v8:item>
+      </Synonym>
+      <Comment></Comment>
+      <Hierarchical>false</Hierarchical>
+      <CodeLength>9</CodeLength>
+      <DescriptionLength>100</DescriptionLength>
+      <CodeType>String</CodeType>
+      <CodeAllowedLength>Variable</CodeAllowedLength>
+      <CheckUnique>true</CheckUnique>
+      <Autonumbering>true</Autonumbering>
+      <DefaultPresentation>AsDescription</DefaultPresentation>
+      <EditType>InDialog</EditType>
+      <UseStandardCommands>true</UseStandardCommands>
+      <DataLockControlMode>Managed</DataLockControlMode>
+      <FullTextSearch>DontUse</FullTextSearch>
+    </Properties>
+    <ChildObjects>
+      <Attribute uuid="60c0f9de-5cd6-54df-bd5f-248108be338c">
+        <Properties>
+          <Name>Год</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Год</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+          <Type>
+            <v8:Type>xs:decimal</v8:Type>
+            <v8:NumberQualifiers>
+              <v8:Digits>10</v8:Digits>
+              <v8:FractionDigits>2</v8:FractionDigits>
+              <v8:AllowedSign>Any</v8:AllowedSign>
+            </v8:NumberQualifiers>
+          </Type>
+          <FillChecking>DontCheck</FillChecking>
+        </Properties>
+      </Attribute>
+      <Attribute uuid="94fd6a13-086b-579d-812f-7b1870e9834f">
+        <Properties>
+          <Name>Описание</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Описание</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+          <Type>
+            <v8:Type>xs:string</v8:Type>
+            <v8:StringQualifiers>
+              <v8:Length>160</v8:Length>
+              <v8:AllowedLength>Variable</v8:AllowedLength>
+            </v8:StringQualifiers>
+          </Type>
+          <FillChecking>DontCheck</FillChecking>
+        </Properties>
+      </Attribute>
+    </ChildObjects>
+  </Catalog>
+</MetaDataObject>

@@ -1,0 +1,161 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+  <Document uuid="0a80e230-1373-5193-80a0-9396b592dbb0">
+    <InternalInfo>
+      <xr:GeneratedType name="DocumentObject.НазначениеНаПроект" category="Object">
+        <xr:TypeId>c86405b8-6ed9-5805-bcab-66bad219fdea</xr:TypeId>
+        <xr:ValueId>0a6236ce-0ed8-5216-bdba-a420e6f9a8fc</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="DocumentRef.НазначениеНаПроект" category="Ref">
+        <xr:TypeId>6c5a1805-d3fe-509b-8ff2-512315359fa3</xr:TypeId>
+        <xr:ValueId>177dee4b-fa6b-5c48-9ee1-d1929b193b9c</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="DocumentSelection.НазначениеНаПроект" category="Selection">
+        <xr:TypeId>cc8711c7-d93e-5df4-8c7f-9610627290c5</xr:TypeId>
+        <xr:ValueId>1dbf47af-d0e1-5062-85f2-1e5b38177c6a</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="DocumentList.НазначениеНаПроект" category="List">
+        <xr:TypeId>937c62b7-279e-5903-90c1-46ca67ac72ad</xr:TypeId>
+        <xr:ValueId>403f6b17-85df-56d6-8c33-d60bab26494f</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="DocumentManager.НазначениеНаПроект" category="Manager">
+        <xr:TypeId>9e0ab218-1387-5053-97d2-f5a6eab6fd55</xr:TypeId>
+        <xr:ValueId>7f2dbe1f-e9cd-5c08-8003-1f57c269f87a</xr:ValueId>
+      </xr:GeneratedType>
+    </InternalInfo>
+    <Properties>
+      <Name>НазначениеНаПроект</Name>
+      <Synonym>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Назначение на проект</v8:content>
+        </v8:item>
+      </Synonym>
+      <Comment></Comment>
+      <NumberType>String</NumberType>
+      <NumberLength>9</NumberLength>
+      <NumberAllowedLength>Variable</NumberAllowedLength>
+      <NumberPeriodicity>Year</NumberPeriodicity>
+      <CheckUnique>true</CheckUnique>
+      <Autonumbering>true</Autonumbering>
+      <RealTimePosting>Deny</RealTimePosting>
+      <RegisterRecordsDeletion>AutoDeleteOnUnpost</RegisterRecordsDeletion>
+      <RegisterRecordsWritingOnPost>WriteModified</RegisterRecordsWritingOnPost>
+      <SequenceFilling>AutoFill</SequenceFilling>
+      <UseStandardCommands>true</UseStandardCommands>
+      <DataLockControlMode>Managed</DataLockControlMode>
+      <FullTextSearch>DontUse</FullTextSearch>
+      <Posting>Deny</Posting>
+    </Properties>
+    <ChildObjects>
+      <Attribute uuid="4b555203-1c6b-5231-9305-fcf7cde04148">
+        <Properties>
+          <Name>Подразделение</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Подразделение</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+          <Type>
+            <v8:Type>cfg:CatalogRef.Подразделения</v8:Type>
+          </Type>
+          <FillChecking>DontCheck</FillChecking>
+        </Properties>
+      </Attribute>
+      <Attribute uuid="1c7ecb62-d343-5dc9-987a-a51a35de29f6">
+        <Properties>
+          <Name>Комментарий</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Комментарий</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+          <Type>
+            <v8:Type>xs:string</v8:Type>
+            <v8:StringQualifiers>
+              <v8:Length>160</v8:Length>
+              <v8:AllowedLength>Variable</v8:AllowedLength>
+            </v8:StringQualifiers>
+          </Type>
+          <FillChecking>DontCheck</FillChecking>
+        </Properties>
+      </Attribute>
+      <Attribute uuid="ae077333-92f2-5e7d-864c-e9727b3e3730">
+        <Properties>
+          <Name>Проект</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Проект</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+          <Type>
+            <v8:Type>cfg:CatalogRef.Проекты</v8:Type>
+          </Type>
+          <FillChecking>DontCheck</FillChecking>
+        </Properties>
+      </Attribute>
+      <TabularSection uuid="ca058f0f-f1bb-5878-89cc-af245776cfff">
+        <InternalInfo>
+          <xr:GeneratedType name="DocumentTabularSection.НазначениеНаПроект.Строки" category="TabularSection">
+            <xr:TypeId>47284a47-f23f-560b-9cf9-ffc28acb542a</xr:TypeId>
+            <xr:ValueId>924a599b-7960-55da-b04a-5a8b69fc14bc</xr:ValueId>
+          </xr:GeneratedType>
+          <xr:GeneratedType name="DocumentTabularSectionRow.НазначениеНаПроект.Строки" category="TabularSectionRow">
+            <xr:TypeId>a60527b5-fc31-5a6a-b1da-22c7d105f804</xr:TypeId>
+            <xr:ValueId>6cf15132-b43f-570f-b704-553b39635329</xr:ValueId>
+          </xr:GeneratedType>
+        </InternalInfo>
+        <Properties>
+          <Name>Строки</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Строки</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+        </Properties>
+        <ChildObjects>
+          <Attribute uuid="be611181-228b-57d4-9c89-503ac77e402e">
+            <Properties>
+              <Name>Сотрудник</Name>
+              <Synonym>
+                <v8:item>
+                  <v8:lang>ru</v8:lang>
+                  <v8:content>Сотрудник</v8:content>
+                </v8:item>
+              </Synonym>
+              <Comment></Comment>
+              <Type>
+                <v8:Type>cfg:CatalogRef.Сотрудники</v8:Type>
+              </Type>
+              <FillChecking>DontCheck</FillChecking>
+            </Properties>
+          </Attribute>
+          <Attribute uuid="b9ce464d-4162-51ec-b50a-2bff9eeb8689">
+            <Properties>
+              <Name>ЭтапПроекта</Name>
+              <Synonym>
+                <v8:item>
+                  <v8:lang>ru</v8:lang>
+                  <v8:content>Этап</v8:content>
+                </v8:item>
+              </Synonym>
+              <Comment></Comment>
+              <Type>
+                <v8:Type>cfg:CatalogRef.ЭтапыПроектов</v8:Type>
+              </Type>
+              <FillChecking>DontCheck</FillChecking>
+            </Properties>
+          </Attribute>
+        </ChildObjects>
+      </TabularSection>
+    </ChildObjects>
+  </Document>
+</MetaDataObject>

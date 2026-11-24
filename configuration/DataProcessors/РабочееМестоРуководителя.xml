@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+  <DataProcessor uuid="e2b24e20-e6cf-5c95-b4f5-2c5701d494ff">
+    <InternalInfo>
+      <xr:GeneratedType name="DataProcessorObject.РабочееМестоРуководителя" category="Object">
+        <xr:TypeId>c8ef8d9d-0f52-5b90-afd0-38ca4afc28e3</xr:TypeId>
+        <xr:ValueId>035322f1-e9de-5c70-a2d3-02a2cdab744a</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="DataProcessorManager.РабочееМестоРуководителя" category="Manager">
+        <xr:TypeId>dc288556-df7b-54e5-8ed0-6116490cec04</xr:TypeId>
+        <xr:ValueId>8745fcd4-c498-53f6-8c13-bdcf92c8caf2</xr:ValueId>
+      </xr:GeneratedType>
+    </InternalInfo>
+    <Properties>
+      <Name>РабочееМестоРуководителя</Name>
+      <Synonym>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Рабочее место руководителя</v8:content>
+        </v8:item>
+      </Synonym>
+      <Comment></Comment>
+      <UseStandardCommands>true</UseStandardCommands>
+      <DefaultForm>DataProcessor.РабочееМестоРуководителя.Form.Форма</DefaultForm>
+    </Properties>
+    <ChildObjects>
+      <Form>Форма</Form>
+    </ChildObjects>
+  </DataProcessor>
+</MetaDataObject>

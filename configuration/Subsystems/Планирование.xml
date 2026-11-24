@@ -13,11 +13,13 @@
       <IncludeInCommandInterface>true</IncludeInCommandInterface>
       <IncludeHelpInContents>false</IncludeHelpInContents>
       <Content>
-        <xr:Item xsi:type="xr:MDObjectRef">Catalog.Подразделения</xr:Item>
-        <xr:Item xsi:type="xr:MDObjectRef">Catalog.Сотрудники</xr:Item>
-        <xr:Item xsi:type="xr:MDObjectRef">Catalog.ВидыРабот</xr:Item>
         <xr:Item xsi:type="xr:MDObjectRef">Document.ПланРабот</xr:Item>
-        <xr:Item xsi:type="xr:MDObjectRef">Report.ЗагрузкаСотрудников</xr:Item>
+        <xr:Item xsi:type="xr:MDObjectRef">Document.ЗаявкаНаВыполнениеРабот</xr:Item>
+        <xr:Item xsi:type="xr:MDObjectRef">Document.ИзменениеПланаРабот</xr:Item>
+        <xr:Item xsi:type="xr:MDObjectRef">Document.НазначениеНаПроект</xr:Item>
+        <xr:Item xsi:type="xr:MDObjectRef">Document.СогласованиеЗаявки</xr:Item>
+        <xr:Item xsi:type="xr:MDObjectRef">Document.АктВыполненныхРабот</xr:Item>
+        <xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ПлановаяЗагрузка</xr:Item>
       </Content>
     </Properties>
     <ChildObjects/>

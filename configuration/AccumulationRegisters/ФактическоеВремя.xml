@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+  <AccumulationRegister uuid="67a05614-9192-5feb-a100-40ff82186ec4">
+    <InternalInfo>
+      <xr:GeneratedType name="AccumulationRegisterRecord.ФактическоеВремя" category="Record">
+        <xr:TypeId>4d2f0df3-5974-5ecf-992b-1d256f95b7d1</xr:TypeId>
+        <xr:ValueId>141191c3-aa79-5a7b-bdd3-47cce873db29</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="AccumulationRegisterManager.ФактическоеВремя" category="Manager">
+        <xr:TypeId>d21aa2fc-87b0-51de-b200-6c407c87c352</xr:TypeId>
+        <xr:ValueId>cef097af-4f4b-5bb2-a6e4-4c5f344d5c26</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="AccumulationRegisterSelection.ФактическоеВремя" category="Selection">
+        <xr:TypeId>6fd135cf-31aa-5336-b616-a8428202f6a4</xr:TypeId>
+        <xr:ValueId>99167b4a-2560-584f-abcf-3316fe1805f8</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="AccumulationRegisterList.ФактическоеВремя" category="List">
+        <xr:TypeId>b1104cf8-c3e2-5363-9127-1d4a0459edef</xr:TypeId>
+        <xr:ValueId>26dad7ff-5d07-5cba-9f3a-44d3403bd5a4</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="AccumulationRegisterRecordSet.ФактическоеВремя" category="RecordSet">
+        <xr:TypeId>d5d10933-463c-5d96-b3cd-118d45e57ced</xr:TypeId>
+        <xr:ValueId>9ff60c52-4e67-5828-b4c8-6ab54fb16807</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="AccumulationRegisterRecordKey.ФактическоеВремя" category="RecordKey">
+        <xr:TypeId>a6de023d-8745-5a98-9370-356fbe2ca6ff</xr:TypeId>
+        <xr:ValueId>8a5d24b4-933b-519c-8de7-0b100b25004e</xr:ValueId>
+      </xr:GeneratedType>
+    </InternalInfo>
+    <Properties>
+      <Name>ФактическоеВремя</Name>
+      <Synonym>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Фактическое время</v8:content>
+        </v8:item>
+      </Synonym>
+      <Comment></Comment>
+      <RegisterType>Turnovers</RegisterType>
+      <UseStandardCommands>true</UseStandardCommands>
+      <DataLockControlMode>Managed</DataLockControlMode>
+      <EnableTotalsSplitting>false</EnableTotalsSplitting>
+    </Properties>
+    <ChildObjects>
+      <Dimension uuid="5398a7dc-a003-58c4-ba86-5013a85d5a08">
+        <Properties>
+          <Name>Сотрудник</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Сотрудник</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+          <Type>
+            <v8:Type>cfg:CatalogRef.Сотрудники</v8:Type>
+          </Type>
+          <FillChecking>DontCheck</FillChecking>
+        </Properties>
+      </Dimension>
+      <Dimension uuid="9146230d-746e-521a-a596-d20b34d6613c">
+        <Properties>
+          <Name>Подразделение</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Подразделение</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+          <Type>
+            <v8:Type>cfg:CatalogRef.Подразделения</v8:Type>
+          </Type>
+          <FillChecking>DontCheck</FillChecking>
+        </Properties>
+      </Dimension>
+      <Resource uuid="8966535a-3f5f-5d6e-896e-338bf1447c5a">
+        <Properties>
+          <Name>Часы</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Часы</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+          <Type>
+            <v8:Type>xs:decimal</v8:Type>
+            <v8:NumberQualifiers>
+              <v8:Digits>10</v8:Digits>
+              <v8:FractionDigits>2</v8:FractionDigits>
+              <v8:AllowedSign>Any</v8:AllowedSign>
+            </v8:NumberQualifiers>
+          </Type>
+          <FillChecking>DontCheck</FillChecking>
+        </Properties>
+      </Resource>
+    </ChildObjects>
+  </AccumulationRegister>
+</MetaDataObject>

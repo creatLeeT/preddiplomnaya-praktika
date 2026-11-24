@@ -1,0 +1,188 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+  <Document uuid="4d029dff-0b00-505e-948f-524f3816de0b">
+    <InternalInfo>
+      <xr:GeneratedType name="DocumentObject.РегистрацияПереработки" category="Object">
+        <xr:TypeId>9f395685-f2fe-58bf-98c7-9e0b22eb4d7f</xr:TypeId>
+        <xr:ValueId>ecf9bf5d-cefb-5637-a8f9-e22e1fb1ced5</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="DocumentRef.РегистрацияПереработки" category="Ref">
+        <xr:TypeId>9f4ee975-2232-5b66-a649-84157b2b82cb</xr:TypeId>
+        <xr:ValueId>5e5818d2-8a69-5e08-801e-e646b602036e</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="DocumentSelection.РегистрацияПереработки" category="Selection">
+        <xr:TypeId>47391e01-cf29-5410-834c-376709fe6db8</xr:TypeId>
+        <xr:ValueId>b25fe646-a830-58fb-b644-05505fa3f926</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="DocumentList.РегистрацияПереработки" category="List">
+        <xr:TypeId>a869d5b3-83d1-5b96-8c9b-1fe6a5e9c103</xr:TypeId>
+        <xr:ValueId>be0d0f7d-a203-50d5-af3c-e35af886ba4d</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="DocumentManager.РегистрацияПереработки" category="Manager">
+        <xr:TypeId>fc7d2eaf-0fcd-57c3-9b46-c0e2e49b6e73</xr:TypeId>
+        <xr:ValueId>52a75f7b-0a09-5c36-a799-ff7060cac131</xr:ValueId>
+      </xr:GeneratedType>
+    </InternalInfo>
+    <Properties>
+      <Name>РегистрацияПереработки</Name>
+      <Synonym>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Регистрация переработки</v8:content>
+        </v8:item>
+      </Synonym>
+      <Comment></Comment>
+      <NumberType>String</NumberType>
+      <NumberLength>9</NumberLength>
+      <NumberAllowedLength>Variable</NumberAllowedLength>
+      <NumberPeriodicity>Year</NumberPeriodicity>
+      <CheckUnique>true</CheckUnique>
+      <Autonumbering>true</Autonumbering>
+      <RealTimePosting>Deny</RealTimePosting>
+      <RegisterRecordsDeletion>AutoDeleteOnUnpost</RegisterRecordsDeletion>
+      <RegisterRecordsWritingOnPost>WriteModified</RegisterRecordsWritingOnPost>
+      <SequenceFilling>AutoFill</SequenceFilling>
+      <UseStandardCommands>true</UseStandardCommands>
+      <DataLockControlMode>Managed</DataLockControlMode>
+      <FullTextSearch>DontUse</FullTextSearch>
+      <Posting>Allow</Posting>
+      <RegisterRecords>
+        <xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.Переработки</xr:Item>
+      </RegisterRecords>
+    </Properties>
+    <ChildObjects>
+      <Attribute uuid="ef1565bc-f399-5c44-9855-e50181ae4395">
+        <Properties>
+          <Name>Подразделение</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Подразделение</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+          <Type>
+            <v8:Type>cfg:CatalogRef.Подразделения</v8:Type>
+          </Type>
+          <FillChecking>DontCheck</FillChecking>
+        </Properties>
+      </Attribute>
+      <Attribute uuid="7cfa2bff-17e4-5aa5-ba60-82ac59e9eab5">
+        <Properties>
+          <Name>Комментарий</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Комментарий</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+          <Type>
+            <v8:Type>xs:string</v8:Type>
+            <v8:StringQualifiers>
+              <v8:Length>160</v8:Length>
+              <v8:AllowedLength>Variable</v8:AllowedLength>
+            </v8:StringQualifiers>
+          </Type>
+          <FillChecking>DontCheck</FillChecking>
+        </Properties>
+      </Attribute>
+      <TabularSection uuid="d0185e67-f4fd-58ca-8de5-e66e8a1be55c">
+        <InternalInfo>
+          <xr:GeneratedType name="DocumentTabularSection.РегистрацияПереработки.Строки" category="TabularSection">
+            <xr:TypeId>565c704c-b62f-5b4a-9596-5458935fa757</xr:TypeId>
+            <xr:ValueId>49618c2b-280d-5d1f-b844-11515b42c42d</xr:ValueId>
+          </xr:GeneratedType>
+          <xr:GeneratedType name="DocumentTabularSectionRow.РегистрацияПереработки.Строки" category="TabularSectionRow">
+            <xr:TypeId>bf11fc37-d43a-586f-a40c-5fff454f2610</xr:TypeId>
+            <xr:ValueId>ff4fca7e-a6c6-55af-8f6c-4b436249caa6</xr:ValueId>
+          </xr:GeneratedType>
+        </InternalInfo>
+        <Properties>
+          <Name>Строки</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Строки</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+        </Properties>
+        <ChildObjects>
+          <Attribute uuid="da5e1869-96ed-53c6-b0e9-28656e0eb180">
+            <Properties>
+              <Name>Сотрудник</Name>
+              <Synonym>
+                <v8:item>
+                  <v8:lang>ru</v8:lang>
+                  <v8:content>Сотрудник</v8:content>
+                </v8:item>
+              </Synonym>
+              <Comment></Comment>
+              <Type>
+                <v8:Type>cfg:CatalogRef.Сотрудники</v8:Type>
+              </Type>
+              <FillChecking>DontCheck</FillChecking>
+            </Properties>
+          </Attribute>
+          <Attribute uuid="8c2abbac-e7fd-5519-80aa-2848575e3037">
+            <Properties>
+              <Name>ДатаРаботы</Name>
+              <Synonym>
+                <v8:item>
+                  <v8:lang>ru</v8:lang>
+                  <v8:content>Дата</v8:content>
+                </v8:item>
+              </Synonym>
+              <Comment></Comment>
+              <Type>
+                <v8:Type>xs:dateTime</v8:Type>
+                <v8:DateQualifiers>
+                  <v8:DateFractions>Date</v8:DateFractions>
+                </v8:DateQualifiers>
+              </Type>
+              <FillChecking>DontCheck</FillChecking>
+            </Properties>
+          </Attribute>
+          <Attribute uuid="59b03c7a-9b98-55cc-80a7-1e343af646c1">
+            <Properties>
+              <Name>Часы</Name>
+              <Synonym>
+                <v8:item>
+                  <v8:lang>ru</v8:lang>
+                  <v8:content>Часы</v8:content>
+                </v8:item>
+              </Synonym>
+              <Comment></Comment>
+              <Type>
+                <v8:Type>xs:decimal</v8:Type>
+                <v8:NumberQualifiers>
+                  <v8:Digits>10</v8:Digits>
+                  <v8:FractionDigits>2</v8:FractionDigits>
+                  <v8:AllowedSign>Any</v8:AllowedSign>
+                </v8:NumberQualifiers>
+              </Type>
+              <FillChecking>DontCheck</FillChecking>
+            </Properties>
+          </Attribute>
+          <Attribute uuid="d6f7293a-c6e3-58bf-b3b3-c7f96ba79ced">
+            <Properties>
+              <Name>Причина</Name>
+              <Synonym>
+                <v8:item>
+                  <v8:lang>ru</v8:lang>
+                  <v8:content>Причина</v8:content>
+                </v8:item>
+              </Synonym>
+              <Comment></Comment>
+              <Type>
+                <v8:Type>cfg:CatalogRef.ПричиныИзмененияПлана</v8:Type>
+              </Type>
+              <FillChecking>DontCheck</FillChecking>
+            </Properties>
+          </Attribute>
+        </ChildObjects>
+      </TabularSection>
+    </ChildObjects>
+  </Document>
+</MetaDataObject>

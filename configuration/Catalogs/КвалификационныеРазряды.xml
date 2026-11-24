@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+  <Catalog uuid="3a82863a-a80d-5a94-9818-46da4712fcfc">
+    <InternalInfo>
+      <xr:GeneratedType name="CatalogObject.КвалификационныеРазряды" category="Object">
+        <xr:TypeId>17185a8d-c9f5-5abe-8938-6ddc99b7a4a1</xr:TypeId>
+        <xr:ValueId>8ffa61eb-2829-5a2e-a9ef-0682576da216</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="CatalogRef.КвалификационныеРазряды" category="Ref">
+        <xr:TypeId>23c568bd-582e-54e9-8927-7fa44a56e682</xr:TypeId>
+        <xr:ValueId>6e430693-d9c1-5bae-a2d1-e785f423b7b2</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="CatalogSelection.КвалификационныеРазряды" category="Selection">
+        <xr:TypeId>0d434b6e-9457-50aa-97ad-675d78d0b75c</xr:TypeId>
+        <xr:ValueId>1ceca7ba-7cbd-5619-9f1c-9cd6e04e112b</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="CatalogList.КвалификационныеРазряды" category="List">
+        <xr:TypeId>828876af-35d9-5fbc-b036-ffdc9d3d77fb</xr:TypeId>
+        <xr:ValueId>f1a1e0c1-b04b-5def-a571-ccec09977a0f</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="CatalogManager.КвалификационныеРазряды" category="Manager">
+        <xr:TypeId>91e4ae52-2d29-5031-9870-02851f8adae7</xr:TypeId>
+        <xr:ValueId>237d1781-51ac-5d07-a8e7-14095768adff</xr:ValueId>
+      </xr:GeneratedType>
+    </InternalInfo>
+    <Properties>
+      <Name>КвалификационныеРазряды</Name>
+      <Synonym>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Квалификационные разряды</v8:content>
+        </v8:item>
+      </Synonym>
+      <Comment></Comment>
+      <Hierarchical>false</Hierarchical>
+      <CodeLength>9</CodeLength>
+      <DescriptionLength>100</DescriptionLength>
+      <CodeType>String</CodeType>
+      <CodeAllowedLength>Variable</CodeAllowedLength>
+      <CheckUnique>true</CheckUnique>
+      <Autonumbering>true</Autonumbering>
+      <DefaultPresentation>AsDescription</DefaultPresentation>
+      <EditType>InDialog</EditType>
+      <UseStandardCommands>true</UseStandardCommands>
+      <DataLockControlMode>Managed</DataLockControlMode>
+      <FullTextSearch>DontUse</FullTextSearch>
+    </Properties>
+    <ChildObjects>
+      <Attribute uuid="fce57cbe-d9de-55f0-9207-4d339a114e34">
+        <Properties>
+          <Name>Описание</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Описание</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+          <Type>
+            <v8:Type>xs:string</v8:Type>
+            <v8:StringQualifiers>
+              <v8:Length>160</v8:Length>
+              <v8:AllowedLength>Variable</v8:AllowedLength>
+            </v8:StringQualifiers>
+          </Type>
+          <FillChecking>DontCheck</FillChecking>
+        </Properties>
+      </Attribute>
+    </ChildObjects>
+  </Catalog>
+</MetaDataObject>

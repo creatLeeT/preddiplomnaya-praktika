@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+  <Enum uuid="5730d534-ddf6-56e4-bf13-cdba04b91a04">
+    <InternalInfo>
+      <xr:GeneratedType name="EnumRef.СтатусыЗаявки" category="Ref">
+        <xr:TypeId>c95ee7f9-0093-5e76-9dbf-30f14cd73f60</xr:TypeId>
+        <xr:ValueId>bc46be5c-3adc-5e73-a540-3d29a5c8cfaa</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="EnumManager.СтатусыЗаявки" category="Manager">
+        <xr:TypeId>f69bb2fe-6273-5c7e-826a-8246397ca213</xr:TypeId>
+        <xr:ValueId>e8b9c09b-0f30-50af-8553-de18074dccc5</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="EnumList.СтатусыЗаявки" category="List">
+        <xr:TypeId>5a0ba062-c853-5998-bcc1-1e55e81afbda</xr:TypeId>
+        <xr:ValueId>2f5d8844-023a-5254-870d-0f175ac3eec6</xr:ValueId>
+      </xr:GeneratedType>
+    </InternalInfo>
+    <Properties>
+      <Name>СтатусыЗаявки</Name>
+      <Synonym>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Статусы заявки</v8:content>
+        </v8:item>
+      </Synonym>
+      <Comment></Comment>
+      <UseStandardCommands>true</UseStandardCommands>
+      <QuickChoice>true</QuickChoice>
+    </Properties>
+    <ChildObjects>
+      <EnumValue uuid="9ee36f7a-ff61-5d01-8023-2b393525bef9">
+        <Properties>
+          <Name>Новая</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Новая</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+        </Properties>
+      </EnumValue>
+      <EnumValue uuid="feeb624c-9b5b-5459-bbd6-9e38cef7730c">
+        <Properties>
+          <Name>ВРаботе</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>В работе</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+        </Properties>
+      </EnumValue>
+      <EnumValue uuid="34b99071-df1f-59b5-8f2d-63c53b5864d6">
+        <Properties>
+          <Name>Согласована</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Согласована</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+        </Properties>
+      </EnumValue>
+      <EnumValue uuid="0d1c437c-d9e0-5923-b4ef-39db5008255a">
+        <Properties>
+          <Name>Отклонена</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Отклонена</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+        </Properties>
+      </EnumValue>
+      <EnumValue uuid="e73db80e-3cc1-5524-9614-1e117088609f">
+        <Properties>
+          <Name>Завершена</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Завершена</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+        </Properties>
+      </EnumValue>
+    </ChildObjects>
+  </Enum>
+</MetaDataObject>

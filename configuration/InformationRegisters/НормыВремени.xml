@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+  <InformationRegister uuid="da8cdb19-cbed-52c3-932c-eea9a477951d">
+    <InternalInfo>
+      <xr:GeneratedType name="InformationRegisterRecord.НормыВремени" category="Record">
+        <xr:TypeId>eaf7954f-d2f3-5ae2-96bf-2119bc78db7c</xr:TypeId>
+        <xr:ValueId>e77e10ec-3786-5766-be12-812103396e7e</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="InformationRegisterManager.НормыВремени" category="Manager">
+        <xr:TypeId>9ea1c6c8-7f8d-53fa-b267-c5575221e8fc</xr:TypeId>
+        <xr:ValueId>ea2e489e-e781-5e3f-90d5-81e34f3d33ed</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="InformationRegisterSelection.НормыВремени" category="Selection">
+        <xr:TypeId>2a83ba5e-634a-5db7-9ca7-c6900f177f8b</xr:TypeId>
+        <xr:ValueId>363d7943-fcfc-581c-8fb2-fdf483db68f7</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="InformationRegisterList.НормыВремени" category="List">
+        <xr:TypeId>435e8c9a-000f-5f5f-b31f-cc86a0d92db4</xr:TypeId>
+        <xr:ValueId>406997f8-2386-55ce-9fb1-d4be4119cef6</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="InformationRegisterRecordSet.НормыВремени" category="RecordSet">
+        <xr:TypeId>56669887-402a-5c0b-bb4a-309d5c1438a2</xr:TypeId>
+        <xr:ValueId>413609d7-dc8b-5f14-96ec-a121236a4ae6</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="InformationRegisterRecordKey.НормыВремени" category="RecordKey">
+        <xr:TypeId>3482be23-1d22-55eb-9034-2c1da34e9390</xr:TypeId>
+        <xr:ValueId>7adbca7c-e52f-5e6f-b590-024fc1d59f30</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="InformationRegisterRecordManager.НормыВремени" category="RecordManager">
+        <xr:TypeId>2080e7a5-1d73-59a2-87dc-5472d4d0e030</xr:TypeId>
+        <xr:ValueId>1babb8e2-0c50-5a0e-a00d-8d2c677d0185</xr:ValueId>
+      </xr:GeneratedType>
+    </InternalInfo>
+    <Properties>
+      <Name>НормыВремени</Name>
+      <Synonym>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Нормы времени</v8:content>
+        </v8:item>
+      </Synonym>
+      <Comment></Comment>
+      <UseStandardCommands>true</UseStandardCommands>
+      <InformationRegisterPeriodicity>Day</InformationRegisterPeriodicity>
+      <WriteMode>Independent</WriteMode>
+      <MainFilterOnPeriod>true</MainFilterOnPeriod>
+      <DataLockControlMode>Managed</DataLockControlMode>
+    </Properties>
+    <ChildObjects>
+      <Dimension uuid="6bf9ead8-31af-5fba-9646-4716c90de314">
+        <Properties>
+          <Name>ВидРаботы</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Вид работы</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+          <Type>
+            <v8:Type>cfg:CatalogRef.ВидыРабот</v8:Type>
+          </Type>
+          <FillChecking>DontCheck</FillChecking>
+        </Properties>
+      </Dimension>
+      <Resource uuid="6c50b7a4-52e7-5f39-91e3-6af51dd1a50e">
+        <Properties>
+          <Name>Часы</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Норма, ч</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+          <Type>
+            <v8:Type>xs:decimal</v8:Type>
+            <v8:NumberQualifiers>
+              <v8:Digits>10</v8:Digits>
+              <v8:FractionDigits>2</v8:FractionDigits>
+              <v8:AllowedSign>Any</v8:AllowedSign>
+            </v8:NumberQualifiers>
+          </Type>
+          <FillChecking>DontCheck</FillChecking>
+        </Properties>
+      </Resource>
+    </ChildObjects>
+  </InformationRegister>
+</MetaDataObject>

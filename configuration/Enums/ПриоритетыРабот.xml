@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+  <Enum uuid="c620a4bd-146c-569f-b3ed-eacd6aa92997">
+    <InternalInfo>
+      <xr:GeneratedType name="EnumRef.ПриоритетыРабот" category="Ref">
+        <xr:TypeId>6fab0f9f-ec33-51de-82c5-d2398d77406f</xr:TypeId>
+        <xr:ValueId>b5f0118f-04e7-563e-b682-d50a7c950ec8</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="EnumManager.ПриоритетыРабот" category="Manager">
+        <xr:TypeId>ef2a1fed-233e-52bf-bb01-e72e1181ff1f</xr:TypeId>
+        <xr:ValueId>aa0d7b02-6270-597b-9b55-92e3ce3bc5ef</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="EnumList.ПриоритетыРабот" category="List">
+        <xr:TypeId>ec15a933-a847-583f-aaa0-388b5e155af7</xr:TypeId>
+        <xr:ValueId>bb68abca-2ece-528d-acf9-f7628e37632a</xr:ValueId>
+      </xr:GeneratedType>
+    </InternalInfo>
+    <Properties>
+      <Name>ПриоритетыРабот</Name>
+      <Synonym>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Приоритеты работ</v8:content>
+        </v8:item>
+      </Synonym>
+      <Comment></Comment>
+      <UseStandardCommands>true</UseStandardCommands>
+      <QuickChoice>true</QuickChoice>
+    </Properties>
+    <ChildObjects>
+      <EnumValue uuid="2280230b-3e04-5b14-b03d-3668fbcf112d">
+        <Properties>
+          <Name>Низкий</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Низкий</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+        </Properties>
+      </EnumValue>
+      <EnumValue uuid="5bdd6d3d-b276-573a-8f66-e5614773f4eb">
+        <Properties>
+          <Name>Средний</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Средний</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+        </Properties>
+      </EnumValue>
+      <EnumValue uuid="969b6037-0acb-5a64-86c1-2833be537821">
+        <Properties>
+          <Name>Высокий</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Высокий</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+        </Properties>
+      </EnumValue>
+      <EnumValue uuid="cfcaca37-35a4-5798-917e-fd3eff8732e1">
+        <Properties>
+          <Name>Критический</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Критический</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+        </Properties>
+      </EnumValue>
+    </ChildObjects>
+  </Enum>
+</MetaDataObject>

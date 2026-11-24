@@ -1,0 +1,188 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+  <Document uuid="8a46bb15-0f61-579c-aab5-34d58a6f7462">
+    <InternalInfo>
+      <xr:GeneratedType name="DocumentObject.ГрафикОтпусков" category="Object">
+        <xr:TypeId>0ae45250-ae96-5411-9695-d73670a36573</xr:TypeId>
+        <xr:ValueId>5237e326-156b-5068-8440-8372ed35770c</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="DocumentRef.ГрафикОтпусков" category="Ref">
+        <xr:TypeId>24dca707-28ea-508c-b60d-5e6b9d89d37e</xr:TypeId>
+        <xr:ValueId>11a93d16-8c5d-5f01-9b99-afb484e32ec6</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="DocumentSelection.ГрафикОтпусков" category="Selection">
+        <xr:TypeId>d2875110-c207-5246-8df2-d154e8da0301</xr:TypeId>
+        <xr:ValueId>32bf950d-7c45-5b3e-b4e1-0eb1e570788f</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="DocumentList.ГрафикОтпусков" category="List">
+        <xr:TypeId>8007cd72-a3d2-5213-a0d8-e9271b13de8e</xr:TypeId>
+        <xr:ValueId>67ec3cea-6d8c-50d1-a6ea-aa4801a2ae95</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="DocumentManager.ГрафикОтпусков" category="Manager">
+        <xr:TypeId>981c2206-7a6b-5b7c-abaa-42bd64fc8348</xr:TypeId>
+        <xr:ValueId>ce219cf8-905a-54e3-b2a9-012bb7d689a5</xr:ValueId>
+      </xr:GeneratedType>
+    </InternalInfo>
+    <Properties>
+      <Name>ГрафикОтпусков</Name>
+      <Synonym>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>График отпусков</v8:content>
+        </v8:item>
+      </Synonym>
+      <Comment></Comment>
+      <NumberType>String</NumberType>
+      <NumberLength>9</NumberLength>
+      <NumberAllowedLength>Variable</NumberAllowedLength>
+      <NumberPeriodicity>Year</NumberPeriodicity>
+      <CheckUnique>true</CheckUnique>
+      <Autonumbering>true</Autonumbering>
+      <RealTimePosting>Deny</RealTimePosting>
+      <RegisterRecordsDeletion>AutoDeleteOnUnpost</RegisterRecordsDeletion>
+      <RegisterRecordsWritingOnPost>WriteModified</RegisterRecordsWritingOnPost>
+      <SequenceFilling>AutoFill</SequenceFilling>
+      <UseStandardCommands>true</UseStandardCommands>
+      <DataLockControlMode>Managed</DataLockControlMode>
+      <FullTextSearch>DontUse</FullTextSearch>
+      <Posting>Deny</Posting>
+    </Properties>
+    <ChildObjects>
+      <Attribute uuid="3a2d5f96-5a97-51a2-b895-833207debb5c">
+        <Properties>
+          <Name>Подразделение</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Подразделение</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+          <Type>
+            <v8:Type>cfg:CatalogRef.Подразделения</v8:Type>
+          </Type>
+          <FillChecking>DontCheck</FillChecking>
+        </Properties>
+      </Attribute>
+      <Attribute uuid="7fa2ab4d-5a73-52d7-a056-295fc673d74d">
+        <Properties>
+          <Name>Комментарий</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Комментарий</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+          <Type>
+            <v8:Type>xs:string</v8:Type>
+            <v8:StringQualifiers>
+              <v8:Length>160</v8:Length>
+              <v8:AllowedLength>Variable</v8:AllowedLength>
+            </v8:StringQualifiers>
+          </Type>
+          <FillChecking>DontCheck</FillChecking>
+        </Properties>
+      </Attribute>
+      <Attribute uuid="f911451e-e9c1-5548-8974-e17788fe20c5">
+        <Properties>
+          <Name>Год</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Год</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+          <Type>
+            <v8:Type>xs:decimal</v8:Type>
+            <v8:NumberQualifiers>
+              <v8:Digits>10</v8:Digits>
+              <v8:FractionDigits>2</v8:FractionDigits>
+              <v8:AllowedSign>Any</v8:AllowedSign>
+            </v8:NumberQualifiers>
+          </Type>
+          <FillChecking>DontCheck</FillChecking>
+        </Properties>
+      </Attribute>
+      <TabularSection uuid="bf83d97b-2ad3-5890-8e32-73018510f0b6">
+        <InternalInfo>
+          <xr:GeneratedType name="DocumentTabularSection.ГрафикОтпусков.Строки" category="TabularSection">
+            <xr:TypeId>fba0c965-4325-574c-b2b3-d6a0b7182a97</xr:TypeId>
+            <xr:ValueId>f735aa04-a38b-5595-bbb1-a27cf4d75102</xr:ValueId>
+          </xr:GeneratedType>
+          <xr:GeneratedType name="DocumentTabularSectionRow.ГрафикОтпусков.Строки" category="TabularSectionRow">
+            <xr:TypeId>fb8575e6-5fb2-571f-9a5b-f049aa503618</xr:TypeId>
+            <xr:ValueId>dfce67ae-51a9-5945-a300-eeaa5b00be59</xr:ValueId>
+          </xr:GeneratedType>
+        </InternalInfo>
+        <Properties>
+          <Name>Строки</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Строки</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+        </Properties>
+        <ChildObjects>
+          <Attribute uuid="071d5652-2c77-5ddc-baed-cdfa2f774fb2">
+            <Properties>
+              <Name>Сотрудник</Name>
+              <Synonym>
+                <v8:item>
+                  <v8:lang>ru</v8:lang>
+                  <v8:content>Сотрудник</v8:content>
+                </v8:item>
+              </Synonym>
+              <Comment></Comment>
+              <Type>
+                <v8:Type>cfg:CatalogRef.Сотрудники</v8:Type>
+              </Type>
+              <FillChecking>DontCheck</FillChecking>
+            </Properties>
+          </Attribute>
+          <Attribute uuid="3020b59d-bebe-593c-9990-bf39849c5a2b">
+            <Properties>
+              <Name>ДатаНачала</Name>
+              <Synonym>
+                <v8:item>
+                  <v8:lang>ru</v8:lang>
+                  <v8:content>Начало</v8:content>
+                </v8:item>
+              </Synonym>
+              <Comment></Comment>
+              <Type>
+                <v8:Type>xs:dateTime</v8:Type>
+                <v8:DateQualifiers>
+                  <v8:DateFractions>Date</v8:DateFractions>
+                </v8:DateQualifiers>
+              </Type>
+              <FillChecking>DontCheck</FillChecking>
+            </Properties>
+          </Attribute>
+          <Attribute uuid="6f10672a-f4ea-59e7-b63b-0daf265667a8">
+            <Properties>
+              <Name>ДатаОкончания</Name>
+              <Synonym>
+                <v8:item>
+                  <v8:lang>ru</v8:lang>
+                  <v8:content>Окончание</v8:content>
+                </v8:item>
+              </Synonym>
+              <Comment></Comment>
+              <Type>
+                <v8:Type>xs:dateTime</v8:Type>
+                <v8:DateQualifiers>
+                  <v8:DateFractions>Date</v8:DateFractions>
+                </v8:DateQualifiers>
+              </Type>
+              <FillChecking>DontCheck</FillChecking>
+            </Properties>
+          </Attribute>
+        </ChildObjects>
+      </TabularSection>
+    </ChildObjects>
+  </Document>
+</MetaDataObject>

@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+  <Constant uuid="d4f87c3d-7414-5ffc-99db-9dac15d03af6">
+    <InternalInfo>
+      <xr:GeneratedType name="ConstantManager.ОсновноеПодразделение" category="Manager">
+        <xr:TypeId>42ecc5cd-584d-51e2-8ef3-6e8f853e7a2f</xr:TypeId>
+        <xr:ValueId>896c2b22-b6ae-5a29-b29b-5f2525de6902</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="ConstantValueManager.ОсновноеПодразделение" category="ValueManager">
+        <xr:TypeId>568eb972-92b4-5003-b0f4-4edaeed62856</xr:TypeId>
+        <xr:ValueId>0be5d1f5-1908-5c59-ae1d-a6f84053756c</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="ConstantValueKey.ОсновноеПодразделение" category="ValueKey">
+        <xr:TypeId>fc05f4e1-ad3c-5bce-9a8c-59b0a83d4328</xr:TypeId>
+        <xr:ValueId>3f8a64b7-4f5c-59ea-8177-ab3f84b787d4</xr:ValueId>
+      </xr:GeneratedType>
+    </InternalInfo>
+    <Properties>
+      <Name>ОсновноеПодразделение</Name>
+      <Synonym>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Основное подразделение</v8:content>
+        </v8:item>
+      </Synonym>
+      <Comment></Comment>
+      <UseStandardCommands>true</UseStandardCommands>
+      <DataLockControlMode>Managed</DataLockControlMode>
+      <Type>
+        <v8:Type>cfg:CatalogRef.Подразделения</v8:Type>
+      </Type>
+    </Properties>
+  </Constant>
+</MetaDataObject>

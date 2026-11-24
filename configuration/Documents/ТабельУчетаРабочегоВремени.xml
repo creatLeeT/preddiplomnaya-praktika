@@ -1,0 +1,188 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+  <Document uuid="69597938-4885-5ce6-ace9-6b57c61a6896">
+    <InternalInfo>
+      <xr:GeneratedType name="DocumentObject.ТабельУчетаРабочегоВремени" category="Object">
+        <xr:TypeId>9df31da0-f668-5b85-82b6-f0f76467cbdd</xr:TypeId>
+        <xr:ValueId>f6cbec93-0cf4-59ad-b646-ad0c7fd64d21</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="DocumentRef.ТабельУчетаРабочегоВремени" category="Ref">
+        <xr:TypeId>7e8760a7-1cdd-51fb-9df6-bd7040511c48</xr:TypeId>
+        <xr:ValueId>40a31062-d047-5a36-a64d-0299a53560bf</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="DocumentSelection.ТабельУчетаРабочегоВремени" category="Selection">
+        <xr:TypeId>018dcdf3-dddc-5a0c-a6ed-ad636ae9ff64</xr:TypeId>
+        <xr:ValueId>e34f27e7-04ae-5f4e-91cd-8b677980658d</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="DocumentList.ТабельУчетаРабочегоВремени" category="List">
+        <xr:TypeId>e09b5202-779a-57ce-9f79-46331ec0ed79</xr:TypeId>
+        <xr:ValueId>05488487-118d-57db-822d-2e4e0bbcecd6</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="DocumentManager.ТабельУчетаРабочегоВремени" category="Manager">
+        <xr:TypeId>61a0dab7-00fb-5172-89d8-c122a1af6b0e</xr:TypeId>
+        <xr:ValueId>623689be-04bf-52d4-bf49-b3fbe2582ce1</xr:ValueId>
+      </xr:GeneratedType>
+    </InternalInfo>
+    <Properties>
+      <Name>ТабельУчетаРабочегоВремени</Name>
+      <Synonym>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Табель учёта рабочего времени</v8:content>
+        </v8:item>
+      </Synonym>
+      <Comment></Comment>
+      <NumberType>String</NumberType>
+      <NumberLength>9</NumberLength>
+      <NumberAllowedLength>Variable</NumberAllowedLength>
+      <NumberPeriodicity>Year</NumberPeriodicity>
+      <CheckUnique>true</CheckUnique>
+      <Autonumbering>true</Autonumbering>
+      <RealTimePosting>Deny</RealTimePosting>
+      <RegisterRecordsDeletion>AutoDeleteOnUnpost</RegisterRecordsDeletion>
+      <RegisterRecordsWritingOnPost>WriteModified</RegisterRecordsWritingOnPost>
+      <SequenceFilling>AutoFill</SequenceFilling>
+      <UseStandardCommands>true</UseStandardCommands>
+      <DataLockControlMode>Managed</DataLockControlMode>
+      <FullTextSearch>DontUse</FullTextSearch>
+      <Posting>Allow</Posting>
+      <RegisterRecords>
+        <xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ФактическоеВремя</xr:Item>
+      </RegisterRecords>
+    </Properties>
+    <ChildObjects>
+      <Attribute uuid="307bc167-0306-542c-9ca8-85f3fb8591f3">
+        <Properties>
+          <Name>Подразделение</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Подразделение</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+          <Type>
+            <v8:Type>cfg:CatalogRef.Подразделения</v8:Type>
+          </Type>
+          <FillChecking>DontCheck</FillChecking>
+        </Properties>
+      </Attribute>
+      <Attribute uuid="5ea1d82b-01ef-5bb5-ad75-31d0cec3e3fe">
+        <Properties>
+          <Name>Комментарий</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Комментарий</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+          <Type>
+            <v8:Type>xs:string</v8:Type>
+            <v8:StringQualifiers>
+              <v8:Length>160</v8:Length>
+              <v8:AllowedLength>Variable</v8:AllowedLength>
+            </v8:StringQualifiers>
+          </Type>
+          <FillChecking>DontCheck</FillChecking>
+        </Properties>
+      </Attribute>
+      <TabularSection uuid="96d20626-ca68-5375-af90-13bf2be7d774">
+        <InternalInfo>
+          <xr:GeneratedType name="DocumentTabularSection.ТабельУчетаРабочегоВремени.Строки" category="TabularSection">
+            <xr:TypeId>8c50c3c2-7ba8-51f2-9574-f2cee39bf2ec</xr:TypeId>
+            <xr:ValueId>c086b501-ad2e-54ba-ac9e-f2da84053a68</xr:ValueId>
+          </xr:GeneratedType>
+          <xr:GeneratedType name="DocumentTabularSectionRow.ТабельУчетаРабочегоВремени.Строки" category="TabularSectionRow">
+            <xr:TypeId>b33ff037-b94d-54b8-ba42-21300d9174c2</xr:TypeId>
+            <xr:ValueId>3d747308-6414-5507-a74e-43e032107108</xr:ValueId>
+          </xr:GeneratedType>
+        </InternalInfo>
+        <Properties>
+          <Name>Строки</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Строки</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+        </Properties>
+        <ChildObjects>
+          <Attribute uuid="65835d8f-ef6d-51d1-8b6a-881736fe0b9c">
+            <Properties>
+              <Name>Сотрудник</Name>
+              <Synonym>
+                <v8:item>
+                  <v8:lang>ru</v8:lang>
+                  <v8:content>Сотрудник</v8:content>
+                </v8:item>
+              </Synonym>
+              <Comment></Comment>
+              <Type>
+                <v8:Type>cfg:CatalogRef.Сотрудники</v8:Type>
+              </Type>
+              <FillChecking>DontCheck</FillChecking>
+            </Properties>
+          </Attribute>
+          <Attribute uuid="2cbd6a33-14b7-56a0-95eb-e4af570947a2">
+            <Properties>
+              <Name>ДатаРаботы</Name>
+              <Synonym>
+                <v8:item>
+                  <v8:lang>ru</v8:lang>
+                  <v8:content>Дата</v8:content>
+                </v8:item>
+              </Synonym>
+              <Comment></Comment>
+              <Type>
+                <v8:Type>xs:dateTime</v8:Type>
+                <v8:DateQualifiers>
+                  <v8:DateFractions>Date</v8:DateFractions>
+                </v8:DateQualifiers>
+              </Type>
+              <FillChecking>DontCheck</FillChecking>
+            </Properties>
+          </Attribute>
+          <Attribute uuid="64c68b1f-d415-5c9a-97ee-2fc52dcf31e9">
+            <Properties>
+              <Name>Часы</Name>
+              <Synonym>
+                <v8:item>
+                  <v8:lang>ru</v8:lang>
+                  <v8:content>Часы</v8:content>
+                </v8:item>
+              </Synonym>
+              <Comment></Comment>
+              <Type>
+                <v8:Type>xs:decimal</v8:Type>
+                <v8:NumberQualifiers>
+                  <v8:Digits>10</v8:Digits>
+                  <v8:FractionDigits>2</v8:FractionDigits>
+                  <v8:AllowedSign>Any</v8:AllowedSign>
+                </v8:NumberQualifiers>
+              </Type>
+              <FillChecking>DontCheck</FillChecking>
+            </Properties>
+          </Attribute>
+          <Attribute uuid="e7dd33ee-4e44-5874-807a-279b5877c201">
+            <Properties>
+              <Name>ВидЗанятости</Name>
+              <Synonym>
+                <v8:item>
+                  <v8:lang>ru</v8:lang>
+                  <v8:content>Вид занятости</v8:content>
+                </v8:item>
+              </Synonym>
+              <Comment></Comment>
+              <Type>
+                <v8:Type>cfg:EnumRef.ВидыЗанятости</v8:Type>
+              </Type>
+              <FillChecking>DontCheck</FillChecking>
+            </Properties>
+          </Attribute>
+        </ChildObjects>
+      </TabularSection>
+    </ChildObjects>
+  </Document>
+</MetaDataObject>

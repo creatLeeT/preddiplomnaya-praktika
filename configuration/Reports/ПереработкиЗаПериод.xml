@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+  <Report uuid="a294b25a-c739-537a-b4a9-a2ae3a8b09ce">
+    <InternalInfo>
+      <xr:GeneratedType name="ReportObject.ПереработкиЗаПериод" category="Object">
+        <xr:TypeId>c85b1831-f6b5-5ac6-97a2-0c3a3d75e93d</xr:TypeId>
+        <xr:ValueId>695cf2e3-0911-590a-b693-81db5a13143d</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="ReportManager.ПереработкиЗаПериод" category="Manager">
+        <xr:TypeId>0ff18ac6-9d1e-5aca-9f69-89973aed3395</xr:TypeId>
+        <xr:ValueId>4a54cd7a-eed7-5ac2-9ce0-4979168b2085</xr:ValueId>
+      </xr:GeneratedType>
+    </InternalInfo>
+    <Properties>
+      <Name>ПереработкиЗаПериод</Name>
+      <Synonym>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Переработки за период</v8:content>
+        </v8:item>
+      </Synonym>
+      <Comment></Comment>
+      <UseStandardCommands>true</UseStandardCommands>
+      <DefaultForm>Report.ПереработкиЗаПериод.Form.ФормаОтчета</DefaultForm>
+    </Properties>
+    <ChildObjects>
+      <Form>ФормаОтчета</Form>
+    </ChildObjects>
+  </Report>
+</MetaDataObject>

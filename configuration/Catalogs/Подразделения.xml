@@ -31,9 +31,9 @@
           <v8:content>Подразделения</v8:content>
         </v8:item>
       </Synonym>
-      <Comment></Comment>
-      <Hierarchical>false</Hierarchical>
-      <CodeLength>9</CodeLength>
+      <Comment/>
+      <Hierarchical>true</Hierarchical>
+      <HierarchyType>HierarchyFoldersAndItems</HierarchyType><LimitLevelCount>false</LimitLevelCount><LevelCount>2</LevelCount><FoldersOnTop>true</FoldersOnTop><CodeLength>9</CodeLength>
       <DescriptionLength>100</DescriptionLength>
       <CodeType>String</CodeType>
       <CodeAllowedLength>Variable</CodeAllowedLength>
@@ -55,7 +55,7 @@
               <v8:content>Описание</v8:content>
             </v8:item>
           </Synonym>
-          <Comment></Comment>
+          <Comment/>
           <Type>
             <v8:Type>xs:string</v8:Type>
             <v8:StringQualifiers>

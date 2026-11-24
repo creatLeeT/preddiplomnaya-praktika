@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+  <Enum uuid="5b1c1d57-85a7-5ace-b4e9-d7ec7e6cbdf4">
+    <InternalInfo>
+      <xr:GeneratedType name="EnumRef.ВидыЗанятости" category="Ref">
+        <xr:TypeId>98e842b8-2434-58e1-81ef-088f7bb7aa76</xr:TypeId>
+        <xr:ValueId>d849abf0-8f61-50da-8568-55d4e20137c1</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="EnumManager.ВидыЗанятости" category="Manager">
+        <xr:TypeId>179cc0de-02e8-5175-8b24-8970f136bc11</xr:TypeId>
+        <xr:ValueId>38c988b8-37e2-5212-b368-8fc5333cd332</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="EnumList.ВидыЗанятости" category="List">
+        <xr:TypeId>530b881b-c2f7-539f-8404-117044d68726</xr:TypeId>
+        <xr:ValueId>cd7b50f5-8e10-51b8-867f-a9b32a09ce28</xr:ValueId>
+      </xr:GeneratedType>
+    </InternalInfo>
+    <Properties>
+      <Name>ВидыЗанятости</Name>
+      <Synonym>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Виды занятости</v8:content>
+        </v8:item>
+      </Synonym>
+      <Comment></Comment>
+      <UseStandardCommands>true</UseStandardCommands>
+      <QuickChoice>true</QuickChoice>
+    </Properties>
+    <ChildObjects>
+      <EnumValue uuid="8174edc0-7d6a-5014-ba3d-0f66f82d96ce">
+        <Properties>
+          <Name>Основная</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Основная</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+        </Properties>
+      </EnumValue>
+      <EnumValue uuid="2a4a42f9-1ed4-5a34-9708-db817ae0e13f">
+        <Properties>
+          <Name>Совмещение</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Совмещение</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+        </Properties>
+      </EnumValue>
+      <EnumValue uuid="6a3a52e2-57be-593c-9237-8efbada5c8d3">
+        <Properties>
+          <Name>Переработка</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Переработка</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+        </Properties>
+      </EnumValue>
+    </ChildObjects>
+  </Enum>
+</MetaDataObject>

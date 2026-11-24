@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+  <Report uuid="74e5b832-5ea0-59f9-b652-b9d126ea8130">
+    <InternalInfo>
+      <xr:GeneratedType name="ReportObject.ЗагрузкаПодразделенийЗаПериод" category="Object">
+        <xr:TypeId>56b24b29-ba60-5933-83f7-c5124baaaeff</xr:TypeId>
+        <xr:ValueId>59ab2098-32b9-5686-9ce1-9f6e3dc66c91</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="ReportManager.ЗагрузкаПодразделенийЗаПериод" category="Manager">
+        <xr:TypeId>446f4a27-73a2-5a31-8ca6-884695db8588</xr:TypeId>
+        <xr:ValueId>0fb93c93-a1c0-56ff-8c63-48a53684129b</xr:ValueId>
+      </xr:GeneratedType>
+    </InternalInfo>
+    <Properties>
+      <Name>ЗагрузкаПодразделенийЗаПериод</Name>
+      <Synonym>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Загрузка подразделений за период</v8:content>
+        </v8:item>
+      </Synonym>
+      <Comment></Comment>
+      <UseStandardCommands>true</UseStandardCommands>
+      <DefaultForm>Report.ЗагрузкаПодразделенийЗаПериод.Form.ФормаОтчета</DefaultForm>
+    </Properties>
+    <ChildObjects>
+      <Form>ФормаОтчета</Form>
+    </ChildObjects>
+  </Report>
+</MetaDataObject>
