@@ -1,0 +1,122 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+  <BusinessProcess uuid="6d06cdea-f0f4-5277-acab-00666626e2a7">
+    <InternalInfo>
+      <xr:GeneratedType name="BusinessProcessObject.СогласованиеПланаРабот" category="Object">
+        <xr:TypeId>87de224a-850f-57de-8955-ab52945cbb41</xr:TypeId>
+        <xr:ValueId>f480f62c-847d-54ce-9055-85d18c73f922</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="BusinessProcessRef.СогласованиеПланаРабот" category="Ref">
+        <xr:TypeId>33d07aa1-37b2-530b-9a21-d190817f0533</xr:TypeId>
+        <xr:ValueId>caf671bd-b40f-5596-89ac-3173475ef250</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="BusinessProcessSelection.СогласованиеПланаРабот" category="Selection">
+        <xr:TypeId>84b3e7cb-67a6-587b-a24f-5a63210060df</xr:TypeId>
+        <xr:ValueId>1c13314e-69da-539c-bccb-85fe64634018</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="BusinessProcessList.СогласованиеПланаРабот" category="List">
+        <xr:TypeId>6cbc0a89-7a94-5e11-ad97-02733d5e17c6</xr:TypeId>
+        <xr:ValueId>743150a4-d263-565c-afe5-447d1eb3ad37</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="BusinessProcessManager.СогласованиеПланаРабот" category="Manager">
+        <xr:TypeId>dacb9d8b-a4b9-5090-8d95-c477bad4bd51</xr:TypeId>
+        <xr:ValueId>ee2c46d4-89a6-5b7a-abc4-51b032258af9</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="BusinessProcessRoutePointRef.СогласованиеПланаРабот" category="RoutePointRef">
+        <xr:TypeId>996187e8-9d8f-5354-a4c5-5d515d31d047</xr:TypeId>
+        <xr:ValueId>e4b16096-48d4-5f77-b566-1ee32ef4a7b3</xr:ValueId>
+      </xr:GeneratedType>
+    </InternalInfo>
+    <Properties>
+      <Name>СогласованиеПланаРабот</Name>
+      <Synonym>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Согласование плана работ</v8:content>
+        </v8:item>
+      </Synonym>
+      <Comment></Comment>
+      <UseStandardCommands>true</UseStandardCommands>
+      <NumberType>String</NumberType>
+      <NumberLength>11</NumberLength>
+      <NumberAllowedLength>Variable</NumberAllowedLength>
+      <CheckUnique>true</CheckUnique>
+      <Autonumbering>true</Autonumbering>
+      <NumberPeriodicity>Nonperiodical</NumberPeriodicity>
+      <Task>Task.ЗадачаИсполнителя</Task>
+      <CreateTaskInPrivilegedMode>true</CreateTaskInPrivilegedMode>
+      <DataLockControlMode>Managed</DataLockControlMode>
+      <FullTextSearch>DontUse</FullTextSearch>
+    </Properties>
+    <ChildObjects>
+      <Attribute uuid="75a8da6b-133e-516e-bc9e-0d6f7ecd66af">
+        <Properties>
+          <Name>ПланРабот</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>План работ</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+          <Type>
+            <v8:Type>cfg:DocumentRef.ПланРабот</v8:Type>
+          </Type>
+          <FillChecking>DontCheck</FillChecking>
+        </Properties>
+      </Attribute>
+      <Attribute uuid="d584f904-8016-5b39-8450-422b1ed2630a">
+        <Properties>
+          <Name>Руководитель</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Руководитель</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+          <Type>
+            <v8:Type>cfg:CatalogRef.Сотрудники</v8:Type>
+          </Type>
+          <FillChecking>DontCheck</FillChecking>
+        </Properties>
+      </Attribute>
+      <Attribute uuid="66ef8193-4a74-5af1-8fac-8a8e7b9dd887">
+        <Properties>
+          <Name>Согласовано</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Согласовано</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+          <Type>
+            <v8:Type>xs:boolean</v8:Type>
+          </Type>
+          <FillChecking>DontCheck</FillChecking>
+        </Properties>
+      </Attribute>
+      <Attribute uuid="1ba9905b-e1d0-5140-ba82-5eb2248cd0e3">
+        <Properties>
+          <Name>Комментарий</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Комментарий</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+          <Type>
+            <v8:Type>xs:string</v8:Type>
+            <v8:StringQualifiers>
+              <v8:Length>160</v8:Length>
+              <v8:AllowedLength>Variable</v8:AllowedLength>
+            </v8:StringQualifiers>
+          </Type>
+          <FillChecking>DontCheck</FillChecking>
+        </Properties>
+      </Attribute>
+    </ChildObjects>
+  </BusinessProcess>
+</MetaDataObject>

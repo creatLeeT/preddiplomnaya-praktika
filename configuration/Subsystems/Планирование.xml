@@ -9,7 +9,7 @@
           <v8:content>Планирование</v8:content>
         </v8:item>
       </Synonym>
-      <Comment></Comment>
+      <Comment/>
       <IncludeInCommandInterface>true</IncludeInCommandInterface>
       <IncludeHelpInContents>false</IncludeHelpInContents>
       <Content>
@@ -20,7 +20,7 @@
         <xr:Item xsi:type="xr:MDObjectRef">Document.СогласованиеЗаявки</xr:Item>
         <xr:Item xsi:type="xr:MDObjectRef">Document.АктВыполненныхРабот</xr:Item>
         <xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ПлановаяЗагрузка</xr:Item>
-      </Content>
+      <xr:Item xsi:type="xr:MDObjectRef">BusinessProcess.СогласованиеПланаРабот</xr:Item><xr:Item xsi:type="xr:MDObjectRef">BusinessProcess.СогласованиеИзмененияПлана</xr:Item><xr:Item xsi:type="xr:MDObjectRef">Task.ЗадачаИсполнителя</xr:Item></Content>
     </Properties>
     <ChildObjects/>
   </Subsystem>

@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+  <Task uuid="26851a52-4c55-5e63-abab-cf5c414f13a5">
+    <InternalInfo>
+      <xr:GeneratedType name="TaskObject.ЗадачаИсполнителя" category="Object">
+        <xr:TypeId>4223c453-97ef-56ec-80d0-be63f18086c2</xr:TypeId>
+        <xr:ValueId>2395e70b-6c3f-58a1-b51a-3514699ae6af</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="TaskRef.ЗадачаИсполнителя" category="Ref">
+        <xr:TypeId>79d72fcb-2573-5f67-99a3-e5a357c7a27d</xr:TypeId>
+        <xr:ValueId>73cff827-8e6d-5458-b36d-b51adfe01a7c</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="TaskSelection.ЗадачаИсполнителя" category="Selection">
+        <xr:TypeId>befb6e04-212d-55cd-bf75-bde8c6cb2a44</xr:TypeId>
+        <xr:ValueId>da7baf61-96ee-5581-a611-ea2f6d54ad52</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="TaskList.ЗадачаИсполнителя" category="List">
+        <xr:TypeId>6b84b9e0-5b15-5596-a6e7-ff391136b2b0</xr:TypeId>
+        <xr:ValueId>b0b344f1-6a65-5e3d-90ed-7996db1ff6b3</xr:ValueId>
+      </xr:GeneratedType>
+      <xr:GeneratedType name="TaskManager.ЗадачаИсполнителя" category="Manager">
+        <xr:TypeId>93fb610c-cea6-54f6-a67b-007139ea4ee4</xr:TypeId>
+        <xr:ValueId>f2b6d8f6-da65-5ece-a656-d26ceb460b6b</xr:ValueId>
+      </xr:GeneratedType>
+    </InternalInfo>
+    <Properties>
+      <Name>ЗадачаИсполнителя</Name>
+      <Synonym>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Задача исполнителя</v8:content>
+        </v8:item>
+      </Synonym>
+      <Comment></Comment>
+      <UseStandardCommands>true</UseStandardCommands>
+      <NumberType>String</NumberType>
+      <NumberLength>11</NumberLength>
+      <NumberAllowedLength>Variable</NumberAllowedLength>
+      <CheckUnique>true</CheckUnique>
+      <Autonumbering>true</Autonumbering>
+      <DescriptionLength>150</DescriptionLength>
+      <DataLockControlMode>Managed</DataLockControlMode>
+      <FullTextSearch>DontUse</FullTextSearch>
+    </Properties>
+    <ChildObjects>
+      <Attribute uuid="dd4ff127-f885-5079-944d-ff53af84839e">
+        <Properties>
+          <Name>Исполнитель</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Исполнитель</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+          <Type>
+            <v8:Type>cfg:CatalogRef.Сотрудники</v8:Type>
+          </Type>
+          <FillChecking>DontCheck</FillChecking>
+        </Properties>
+      </Attribute>
+      <Attribute uuid="794bf2c1-16e1-5a10-89fa-d21ba6dfad11">
+        <Properties>
+          <Name>Результат</Name>
+          <Synonym>
+            <v8:item>
+              <v8:lang>ru</v8:lang>
+              <v8:content>Результат выполнения</v8:content>
+            </v8:item>
+          </Synonym>
+          <Comment></Comment>
+          <Type>
+            <v8:Type>xs:string</v8:Type>
+            <v8:StringQualifiers>
+              <v8:Length>160</v8:Length>
+              <v8:AllowedLength>Variable</v8:AllowedLength>
+            </v8:StringQualifiers>
+          </Type>
+          <FillChecking>DontCheck</FillChecking>
+        </Properties>
+      </Attribute>
+    </ChildObjects>
+  </Task>
+</MetaDataObject>

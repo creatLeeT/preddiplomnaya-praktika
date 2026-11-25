@@ -1,0 +1,198 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<GraphicalSchema xmlns="http://v8.1c.ru/8.3/xcf/scheme" xmlns:sch="http://v8.1c.ru/8.2/data/graphscheme" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+  <GridEnabled>true</GridEnabled>
+  <DrawGridMode>Lines</DrawGridMode>
+  <GridHorizontalStep>20</GridHorizontalStep>
+  <GridVerticalStep>20</GridVerticalStep>
+  <Items>
+    <Start id="1" uuid="aa5004d1-181a-5b58-a028-bccd7baf010d">
+      <Properties>
+        <Name>Старт</Name>
+        <Title/>
+        <Location top="20" left="380" bottom="60" right="420"/>
+      </Properties>
+    </Start>
+    <Activity id="2" uuid="3024cafd-cd2e-5f19-b6ac-d764c8b6d532">
+      <Properties>
+        <Name>РассмотрениеИзменения</Name>
+        <Title>
+          <v8:item>
+            <v8:lang>ru</v8:lang>
+            <v8:content>Рассмотрение изменения руководителем</v8:content>
+          </v8:item>
+        </Title>
+        <Location top="100" left="320" bottom="160" right="480"/>
+        <TaskDescription>Рассмотрение изменения руководителем</TaskDescription>
+        <Group>false</Group>
+      </Properties>
+      <Events>
+        <Event name="OnCreateTask">РассмотрениеИзмененияПриСозданииЗадач</Event>
+      </Events>
+    </Activity>
+    <Condition id="3" uuid="919e726e-8b9c-5235-8150-abdc6c964739">
+      <Properties>
+        <Name>ИзменениеПринято</Name>
+        <Title>
+          <v8:item>
+            <v8:lang>ru</v8:lang>
+            <v8:content>Изменение принято?</v8:content>
+          </v8:item>
+        </Title>
+        <Location top="200" left="340" bottom="260" right="460"/>
+        <TruePortIndex>3</TruePortIndex>
+        <FalsePortIndex>1</FalsePortIndex>
+      </Properties>
+      <Events>
+        <Event name="ConditionCheck">ИзменениеПринятоПроверкаУсловия</Event>
+      </Events>
+    </Condition>
+    <Activity id="4" uuid="4af5b63e-9201-59d4-af22-ff33a33da78c">
+      <Properties>
+        <Name>ВнесениеИзменения</Name>
+        <Title>
+          <v8:item>
+            <v8:lang>ru</v8:lang>
+            <v8:content>Внесение изменения в план</v8:content>
+          </v8:item>
+        </Title>
+        <Location top="200" left="540" bottom="260" right="700"/>
+        <TaskDescription>Внесение изменения в план</TaskDescription>
+        <Group>false</Group>
+      </Properties>
+      <Events>
+        <Event name="OnCreateTask">ВнесениеИзмененияПриСозданииЗадач</Event>
+        <Event name="OnExecute">ВнесениеИзмененияПриВыполнении</Event>
+      </Events>
+    </Activity>
+    <Completion id="5" uuid="b1d0aeed-328b-5c96-8700-8cb10977ae55">
+      <Properties>
+        <Name>Завершение</Name>
+        <Title/>
+        <Location top="340" left="380" bottom="380" right="420"/>
+      </Properties>
+    </Completion>
+    <ConnectionLine id="6">
+      <Properties>
+        <Name>Линия1</Name>
+        <Title/>
+        <PivotPoints>
+          <Point x="400" y="60"/>
+          <Point x="400" y="100"/>
+        </PivotPoints>
+        <Connect>
+          <From>
+            <Item>Старт</Item>
+            <PortIndex>4</PortIndex>
+          </From>
+          <To>
+            <Item>РассмотрениеИзменения</Item>
+            <PortIndex>2</PortIndex>
+          </To>
+        </Connect>
+        <DecorativeLine>false</DecorativeLine>
+        <EndArrow>Filled</EndArrow>
+      </Properties>
+    </ConnectionLine>
+    <ConnectionLine id="7">
+      <Properties>
+        <Name>Линия2</Name>
+        <Title/>
+        <PivotPoints>
+          <Point x="400" y="160"/>
+          <Point x="400" y="200"/>
+        </PivotPoints>
+        <Connect>
+          <From>
+            <Item>РассмотрениеИзменения</Item>
+            <PortIndex>4</PortIndex>
+          </From>
+          <To>
+            <Item>ИзменениеПринято</Item>
+            <PortIndex>2</PortIndex>
+          </To>
+        </Connect>
+        <DecorativeLine>false</DecorativeLine>
+        <EndArrow>Filled</EndArrow>
+      </Properties>
+    </ConnectionLine>
+    <ConnectionLine id="8">
+      <Properties>
+        <Name>Линия3</Name>
+        <Title>
+          <v8:item>
+            <v8:lang>ru</v8:lang>
+            <v8:content>Да</v8:content>
+          </v8:item>
+        </Title>
+        <PivotPoints>
+          <Point x="460" y="230"/>
+          <Point x="540" y="230"/>
+        </PivotPoints>
+        <Connect>
+          <From>
+            <Item>ИзменениеПринято</Item>
+            <PortIndex>3</PortIndex>
+          </From>
+          <To>
+            <Item>ВнесениеИзменения</Item>
+            <PortIndex>1</PortIndex>
+          </To>
+        </Connect>
+        <DecorativeLine>false</DecorativeLine>
+        <EndArrow>Filled</EndArrow>
+      </Properties>
+    </ConnectionLine>
+    <ConnectionLine id="9">
+      <Properties>
+        <Name>Линия4</Name>
+        <Title>
+          <v8:item>
+            <v8:lang>ru</v8:lang>
+            <v8:content>Нет</v8:content>
+          </v8:item>
+        </Title>
+        <PivotPoints>
+          <Point x="340" y="230"/>
+          <Point x="300" y="230"/>
+          <Point x="300" y="360"/>
+          <Point x="380" y="360"/>
+        </PivotPoints>
+        <Connect>
+          <From>
+            <Item>ИзменениеПринято</Item>
+            <PortIndex>1</PortIndex>
+          </From>
+          <To>
+            <Item>Завершение</Item>
+            <PortIndex>1</PortIndex>
+          </To>
+        </Connect>
+        <DecorativeLine>false</DecorativeLine>
+        <EndArrow>Filled</EndArrow>
+      </Properties>
+    </ConnectionLine>
+    <ConnectionLine id="10">
+      <Properties>
+        <Name>Линия5</Name>
+        <Title/>
+        <PivotPoints>
+          <Point x="620" y="260"/>
+          <Point x="620" y="360"/>
+          <Point x="420" y="360"/>
+        </PivotPoints>
+        <Connect>
+          <From>
+            <Item>ВнесениеИзменения</Item>
+            <PortIndex>4</PortIndex>
+          </From>
+          <To>
+            <Item>Завершение</Item>
+            <PortIndex>3</PortIndex>
+          </To>
+        </Connect>
+        <DecorativeLine>false</DecorativeLine>
+        <EndArrow>Filled</EndArrow>
+      </Properties>
+    </ConnectionLine>
+  </Items>
+</GraphicalSchema>

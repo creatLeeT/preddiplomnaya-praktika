@@ -1,0 +1,235 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<GraphicalSchema xmlns="http://v8.1c.ru/8.3/xcf/scheme" xmlns:sch="http://v8.1c.ru/8.2/data/graphscheme" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+  <GridEnabled>true</GridEnabled>
+  <DrawGridMode>Lines</DrawGridMode>
+  <GridHorizontalStep>20</GridHorizontalStep>
+  <GridVerticalStep>20</GridVerticalStep>
+  <Items>
+    <Start id="1" uuid="b75f84a1-8a30-581f-8cff-934a3b6ae8b2">
+      <Properties>
+        <Name>Старт</Name>
+        <Title/>
+        <Location top="20" left="380" bottom="60" right="420"/>
+      </Properties>
+    </Start>
+    <Activity id="2" uuid="21e24759-d80c-54a8-85d7-369dd390319a">
+      <Properties>
+        <Name>ПроверкаПлана</Name>
+        <Title>
+          <v8:item>
+            <v8:lang>ru</v8:lang>
+            <v8:content>Проверка плана руководителем</v8:content>
+          </v8:item>
+        </Title>
+        <Location top="100" left="320" bottom="160" right="480"/>
+        <TaskDescription>Проверка плана руководителем</TaskDescription>
+        <Group>false</Group>
+      </Properties>
+      <Events>
+        <Event name="OnCreateTask">ПроверкаПланаПриСозданииЗадач</Event>
+      </Events>
+    </Activity>
+    <Condition id="3" uuid="22729b35-817a-5848-b8e4-c79f22d6f6fb">
+      <Properties>
+        <Name>ПланСогласован</Name>
+        <Title>
+          <v8:item>
+            <v8:lang>ru</v8:lang>
+            <v8:content>План согласован?</v8:content>
+          </v8:item>
+        </Title>
+        <Location top="200" left="340" bottom="260" right="460"/>
+        <TruePortIndex>3</TruePortIndex>
+        <FalsePortIndex>1</FalsePortIndex>
+      </Properties>
+      <Events>
+        <Event name="ConditionCheck">ПланСогласованПроверкаУсловия</Event>
+      </Events>
+    </Condition>
+    <Activity id="4" uuid="c312dbad-714a-5a0e-8988-ab8558226365">
+      <Properties>
+        <Name>ДоработкаПлана</Name>
+        <Title>
+          <v8:item>
+            <v8:lang>ru</v8:lang>
+            <v8:content>Доработка плана ответственным</v8:content>
+          </v8:item>
+        </Title>
+        <Location top="200" left="100" bottom="260" right="260"/>
+        <TaskDescription>Доработка плана ответственным</TaskDescription>
+        <Group>false</Group>
+      </Properties>
+      <Events>
+        <Event name="OnCreateTask">ДоработкаПланаПриСозданииЗадач</Event>
+      </Events>
+    </Activity>
+    <Activity id="5" uuid="35ace655-ca67-504b-8d9a-f7a58f54d34b">
+      <Properties>
+        <Name>ПроведениеПлана</Name>
+        <Title>
+          <v8:item>
+            <v8:lang>ru</v8:lang>
+            <v8:content>Проведение плана</v8:content>
+          </v8:item>
+        </Title>
+        <Location top="200" left="540" bottom="260" right="700"/>
+        <TaskDescription>Проведение плана</TaskDescription>
+        <Group>false</Group>
+      </Properties>
+      <Events>
+        <Event name="OnCreateTask">ПроведениеПланаПриСозданииЗадач</Event>
+        <Event name="OnExecute">ПроведениеПланаПриВыполнении</Event>
+      </Events>
+    </Activity>
+    <Completion id="6" uuid="5ec9fc72-c34b-528d-90cf-3feeed59a121">
+      <Properties>
+        <Name>Завершение</Name>
+        <Title/>
+        <Location top="300" left="600" bottom="340" right="640"/>
+      </Properties>
+    </Completion>
+    <ConnectionLine id="7">
+      <Properties>
+        <Name>Линия1</Name>
+        <Title/>
+        <PivotPoints>
+          <Point x="400" y="60"/>
+          <Point x="400" y="100"/>
+        </PivotPoints>
+        <Connect>
+          <From>
+            <Item>Старт</Item>
+            <PortIndex>4</PortIndex>
+          </From>
+          <To>
+            <Item>ПроверкаПлана</Item>
+            <PortIndex>2</PortIndex>
+          </To>
+        </Connect>
+        <DecorativeLine>false</DecorativeLine>
+        <EndArrow>Filled</EndArrow>
+      </Properties>
+    </ConnectionLine>
+    <ConnectionLine id="8">
+      <Properties>
+        <Name>Линия2</Name>
+        <Title/>
+        <PivotPoints>
+          <Point x="400" y="160"/>
+          <Point x="400" y="200"/>
+        </PivotPoints>
+        <Connect>
+          <From>
+            <Item>ПроверкаПлана</Item>
+            <PortIndex>4</PortIndex>
+          </From>
+          <To>
+            <Item>ПланСогласован</Item>
+            <PortIndex>2</PortIndex>
+          </To>
+        </Connect>
+        <DecorativeLine>false</DecorativeLine>
+        <EndArrow>Filled</EndArrow>
+      </Properties>
+    </ConnectionLine>
+    <ConnectionLine id="9">
+      <Properties>
+        <Name>Линия3</Name>
+        <Title>
+          <v8:item>
+            <v8:lang>ru</v8:lang>
+            <v8:content>Да</v8:content>
+          </v8:item>
+        </Title>
+        <PivotPoints>
+          <Point x="460" y="230"/>
+          <Point x="540" y="230"/>
+        </PivotPoints>
+        <Connect>
+          <From>
+            <Item>ПланСогласован</Item>
+            <PortIndex>3</PortIndex>
+          </From>
+          <To>
+            <Item>ПроведениеПлана</Item>
+            <PortIndex>1</PortIndex>
+          </To>
+        </Connect>
+        <DecorativeLine>false</DecorativeLine>
+        <EndArrow>Filled</EndArrow>
+      </Properties>
+    </ConnectionLine>
+    <ConnectionLine id="10">
+      <Properties>
+        <Name>Линия4</Name>
+        <Title>
+          <v8:item>
+            <v8:lang>ru</v8:lang>
+            <v8:content>Нет</v8:content>
+          </v8:item>
+        </Title>
+        <PivotPoints>
+          <Point x="340" y="230"/>
+          <Point x="260" y="230"/>
+        </PivotPoints>
+        <Connect>
+          <From>
+            <Item>ПланСогласован</Item>
+            <PortIndex>1</PortIndex>
+          </From>
+          <To>
+            <Item>ДоработкаПлана</Item>
+            <PortIndex>3</PortIndex>
+          </To>
+        </Connect>
+        <DecorativeLine>false</DecorativeLine>
+        <EndArrow>Filled</EndArrow>
+      </Properties>
+    </ConnectionLine>
+    <ConnectionLine id="11">
+      <Properties>
+        <Name>Линия5</Name>
+        <Title/>
+        <PivotPoints>
+          <Point x="180" y="200"/>
+          <Point x="180" y="130"/>
+          <Point x="320" y="130"/>
+        </PivotPoints>
+        <Connect>
+          <From>
+            <Item>ДоработкаПлана</Item>
+            <PortIndex>2</PortIndex>
+          </From>
+          <To>
+            <Item>ПроверкаПлана</Item>
+            <PortIndex>1</PortIndex>
+          </To>
+        </Connect>
+        <DecorativeLine>false</DecorativeLine>
+        <EndArrow>Filled</EndArrow>
+      </Properties>
+    </ConnectionLine>
+    <ConnectionLine id="12">
+      <Properties>
+        <Name>Линия6</Name>
+        <Title/>
+        <PivotPoints>
+          <Point x="620" y="260"/>
+          <Point x="620" y="300"/>
+        </PivotPoints>
+        <Connect>
+          <From>
+            <Item>ПроведениеПлана</Item>
+            <PortIndex>4</PortIndex>
+          </From>
+          <To>
+            <Item>Завершение</Item>
+            <PortIndex>2</PortIndex>
+          </To>
+        </Connect>
+        <DecorativeLine>false</DecorativeLine>
+        <EndArrow>Filled</EndArrow>
+      </Properties>
+    </ConnectionLine>
+  </Items>
+</GraphicalSchema>
